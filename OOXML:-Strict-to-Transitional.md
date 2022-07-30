@@ -9,25 +9,25 @@ To convert a .xlsx spreadsheet saved in Strict conformance to .xlsx in Transitio
 In `[Content_Types].xml` and any file in folders `xl` and `xl/worksheets`:
 
 **Replace**
-`"http://purl.oclc.org/ooxml/spreadsheetml/main"`
+`http://purl.oclc.org/ooxml/spreadsheetml/main`
 with 
-`"http://schemas.openxmlformats.org/spreadsheetml/2006/main"`
+`http://schemas.openxmlformats.org/spreadsheetml/2006/main`
 
 In workbook.xml and files in the folder `_rels` and `xl/rels`:
 
 **Replace**
-`"http://purl.oclc.org/ooxml/officeDocument/relationships"`
+`http://purl.oclc.org/ooxml/officeDocument/relationships`
 with 
-`"http://schemas.openxmlformats.org/officeDocument/2006/relationships"`
+`http://schemas.openxmlformats.org/officeDocument/2006/relationships`
 
 In folder `_rels`, `xl/rels` and any relationship folders e.g. `externalLinks`, relationships are mapped in `.rels` files and in these files, the above namespaces will have suffixed paths after `/relationships` e.g. `/relationships/externalLinkPath`. Keep the suffixed paths and merge them with the above namespace.
 
 In any file in folder `/xl/theme` e.g. `theme1.xml`:
 
 **Replace**
-`"http://purl.oclc.org/ooxml/drawingml/main"`
+`http://purl.oclc.org/ooxml/drawingml/main`
 with 
-`"http://schemas.openxmlformats.org/drawingml/2006/main"`
+`http://schemas.openxmlformats.org/drawingml/2006/main`
 
 ### Workbook conformance class
 In `workbook.xml` before tag `<fileVersion`:
@@ -35,9 +35,9 @@ In `workbook.xml` before tag `<fileVersion`:
 `conformance="strict">`
 
 **Replace**
-`"strict"`
+`strict`
 with 
-`"transitional"`
+`transitional`
 
 `conformance="strict"` could be deleted alltogether since no appearance of conformance class means by default the spreadsheet is transitional, but I prefer to have it explicit.
 
