@@ -3,22 +3,31 @@ Essentially a Strict .xlsx is identical to a Transitional .xlsx in terms of the 
 ## XML changes
 To convert a .xlsx saved in Strict conformance to .xlsx in Transitional conformance, the following changes to the spreadsheet's XML are necessary. To reach the spreadsheet's XML code, rename the file with suffix ".zip" and then unzip the folder. Commit the following changes to the XML code of a Strict .xlsx spreadsheet to change from Strict to Transitional conformance.
 
-### Change workbook namespace
-In workbook.xml after tag <workbook
-
-`xmlns="http://purl.oclc.org/ooxml/spreadsheetml/main" xmlns:r="http://purl.oclc.org/ooxml/officeDocument/relationships" xmlns:mc=`
+### Namespaces
+In `[Content_Types].xml` and any file in folder `xl` and `xl/worksheets`
 
 **Replace**
 `"http://purl.oclc.org/ooxml/spreadsheetml/main"`
 with 
 `"http://schemas.openxmlformats.org/spreadsheetml/2006/main"`
 
+In workbook.xml and files in the folder `_rels` and `xl/rels`
+
 **Replace**
 `"http://purl.oclc.org/ooxml/officeDocument/relationships"`
 with 
 `"http://schemas.openxmlformats.org/officeDocument/2006/relationships"`
 
-### Change workbook conformance class
+In folder `_rels` and `xl/rels` all relationships are mapped in `.rels` files and in these files, the above namespaces will have suffixed paths after `/relationships` e.g. `/relationships/externalLinkPath`. Keep the suffixed paths and merge them with the above namespace.
+
+In any file in folder `/xl/theme`
+
+**Replace**
+`"http://purl.oclc.org/ooxml/drawingml/main"`
+with 
+`"http://schemas.openxmlformats.org/drawingml/2006/main"`
+
+### Workbook conformance class
 In workbook.xml before tag <fileVersion
 
 `conformance="strict">`
@@ -30,21 +39,8 @@ with
 
 `conformance="strict"` could be deleted alltogether since no appearance of conformance class means by default the spreadsheet is transitional, but I prefer to have it explicit.
 
-
-### Change worksheets namespace
-In folder "worksheets", any sheet "sheet1.xml", "sheet2.xml" etc. have this code after tag <worksheet
-
-`xmlns="http://purl.oclc.org/ooxml/spreadsheetml/main" xmlns:r="http://purl.oclc.org/ooxml/officeDocument/relationships" xmlns:v="urn:schemas-microsoft-com:vml"`
-
-**Replace**
-`"http://purl.oclc.org/ooxml/spreadsheetml/main"`
-with 
-`"http://schemas.openxmlformats.org/spreadsheetml/2006/main"`
-
-**Replace**
-`"http://purl.oclc.org/ooxml/officeDocument/relationships"`
-with 
-`"http://schemas.openxmlformats.org/officeDocument/2006/relationships"`
+### urn:schemas
+In folder "worksheets", any sheet "sheet1.xml", "sheet2.xml" etc.
 
 **Delete**
 `xmlns:v="urn:schemas-microsoft-com:vml"`
