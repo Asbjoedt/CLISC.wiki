@@ -20,7 +20,7 @@ with
 
 In folder `_rels`, `xl/rels` and any relationship folders e.g. `externalLinks`, relationships are mapped in `.rels` files and in these files, the above namespaces will have suffixed paths after `/relationships` e.g. `/relationships/externalLinkPath`. Keep the suffixed paths and merge them with the above namespace.
 
-In any file in folder `/xl/theme`:
+In any file in folder `/xl/theme` e.g. `theme1.xml`:
 
 **Replace**
 `"http://purl.oclc.org/ooxml/drawingml/main"`
@@ -40,7 +40,7 @@ with
 `conformance="strict"` could be deleted alltogether since no appearance of conformance class means by default the spreadsheet is transitional, but I prefer to have it explicit.
 
 ### urn:schemas
-Any file in folder `worksheets`:
+Any file in folder `xl/worksheets` e.g. `sheet1.xml`:
 
 **Delete**
 `xmlns:v="urn:schemas-microsoft-com:vml"`
