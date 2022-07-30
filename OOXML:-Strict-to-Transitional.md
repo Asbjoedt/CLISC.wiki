@@ -4,7 +4,7 @@ Essentially a Strict .xlsx is identical to a Transitional .xlsx in terms of the 
 To convert a .xlsx saved in Strict conformance to .xlsx in Transitional conformance, the following changes to the spreadsheet's XML are necessary. To reach the spreadsheet's XML code, rename the file with suffix ".zip" and then unzip the folder. Commit the following changes to the XML code of a Strict .xlsx spreadsheet to change from Strict to Transitional conformance.
 
 ### Namespaces
-In `[Content_Types].xml` and any file in folder `xl` and `xl/worksheets`:
+In `[Content_Types].xml` and any file in folders `xl` and `xl/worksheets`:
 
 **Replace**
 `"http://purl.oclc.org/ooxml/spreadsheetml/main"`
@@ -28,7 +28,7 @@ with
 `"http://schemas.openxmlformats.org/drawingml/2006/main"`
 
 ### Workbook conformance class
-In workbook.xml before tag `<fileVersion`:
+In `workbook.xml` before tag `<fileVersion`:
 
 `conformance="strict">`
 
