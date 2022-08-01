@@ -11,7 +11,7 @@
 * --> .ots | OpenDocument Spreadsheet Template | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1038) | [Wikidata](https://www.wikidata.org/wiki/Q184473)
 * **Google Sheets:** .gsheet | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1880) | [Wikidata](https://www.wikidata.org/wiki/Q28757918)
 * **Apple Numbers:** .numbers | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1626) | [Wikidata](https://www.wikidata.org/wiki/Q34275169)
-* **Delimiter separated file format:** .csv, .tsv
+* **Delimiter separated file formats:** .csv, .tsv
 * **Markup language file formats:** .xml
 * **Legacy Excel file formats:** .xla, .xls, .xlt
 * --> .xla | Legacy Microsoft Excel Spreadsheet Add-In | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=179) | [Wikidata](https://www.wikidata.org/wiki/Q51800130)
