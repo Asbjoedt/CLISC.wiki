@@ -33,8 +33,8 @@
 ## CLISC unaccepted conversion file formats
 * .xla and .xlam are Microsoft Excel Add-in files and cannot contain worksheet cell information. Therefore, they are excluded from conversion but will be copied to the new archive directory, if archiving is selected.
 * .gsheet is only a hyperlink to the file in cloud Google Sheets and cannot be processed. Instead, you receive an alert to manually handle the identified spreadsheet. They will not be copied, if archiving is selected.
-* .numbers is an operating system-specific file format used in the Apple Numbers spreadsheet application. I have no experience with or care for the Apple ecosystem. I won't spend time on finding a solution at the moment. They will not be copied, if archiving is selected.
-* .csv, .tsv and .xml may be used to keep data originated from or being used in a spreadsheet application, but they may also be used as datasets or tables in other contexts. Therefore, it is impractical to assume they are spreadsheets. They will not be copied, if archiving is selected.
-* .123, .wks, .wk1, .wk2, .wk3, .wk4, .dif and .sxc were used by deprecated spreadsheet applications, and these applications have been deprecated for over a decade and in most cases for much longer. They are not even included in the counting and they will not be copied, if archiving is selected.
+* .numbers is a file format used in the Apple Numbers spreadsheet application, which is an app specific for the macOS and iOS operating systems. I have no experience with or care for the Apple ecosystem. I won't spend time on finding a solution at the moment. They will not be copied, if archiving is selected.
+* .csv, .tsv and .xml may be used to store data originated from or being used in a spreadsheet app, but they may also be used as datasets or tables used in other contexts. Therefore, it is impractical to assume they are spreadsheets. They will not be copied, if archiving is selected.
+* .123, .wks, .wk1, .wk2, .wk3, .wk4, .dif and .sxc were used by deprecated spreadsheet apps. These apps have been deprecated for over a decade and in most cases for much longer. They are not even included in the counting and they will not be copied, if archiving is selected.
 
 If you don't agree with the above assessments, [create an issue](https://github.com/Asbjoedt/CLISC/issues).
