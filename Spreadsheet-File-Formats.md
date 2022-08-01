@@ -9,8 +9,8 @@
 * --> .fods | OpenDocument Flat XML Spreadsheet | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=listReport) | [Wikidata](https://www.wikidata.org/wiki/Q105855298)
 * --> .ods | OpenDocument Spreadsheet | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1038) | [Wikidata](https://www.wikidata.org/wiki/Q29167476)
 * --> .ots | OpenDocument Spreadsheet Template | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1038) | [Wikidata](https://www.wikidata.org/wiki/Q184473)
-* **Google Sheets:** .gsheet
-* **Apple Numbers:** .numbers
+* **Google Sheets:** .gsheet | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1880) | [Wikidata](https://www.wikidata.org/wiki/Q28757918)
+* **Apple Numbers:** .numbers | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1626) | [Wikidata](https://www.wikidata.org/wiki/Q34275169)
 * **Delimiter separated file format:** .csv, .tsv
 * **Markup language file formats:** .xml
 * **Legacy Excel file formats:** .xla, .xls, .xlt
