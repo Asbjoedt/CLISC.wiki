@@ -22,6 +22,6 @@
 | Method  | Input file formats | Output file formats |
 | ------------- | ------------- | ------------- |
 | Count  | .fods, .ods, .ots, .xla, .xlam, .xls, .xlsb, .xlsm, .xlsx (Transitional and Strict), .xlt, .xltm, .xltx  | |
-| Convert| .fods, .ods, .ots, .xls, .xlsb, .xlsm, .xlsx (Transitional and Strict), .xlt, .xltm, .xltx   | .xlsx (Transitional |
+| Convert| .fods, .ods, .ots, .xls, .xlsb, .xlsm, .xlsx (Transitional and Strict), .xlt, .xltm, .xltx   | .xlsx (Transitional) |
 | Compare | Identical to Convert |  |
 | Archive  | Identical to Convert  | .xlsx (Transtional), .ods |
