@@ -9,10 +9,15 @@
 * --> .fods | OpenDocument Flat XML Spreadsheet | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=listReport) | [Wikidata](https://www.wikidata.org/wiki/Q105855298)
 * --> .ods | OpenDocument Spreadsheet | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1038) | [Wikidata](https://www.wikidata.org/wiki/Q29167476)
 * --> .ots | OpenDocument Spreadsheet Template | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1038) | [Wikidata](https://www.wikidata.org/wiki/Q184473)
-* **Google Sheets:** .gsheet | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1880) | [Wikidata](https://www.wikidata.org/wiki/Q28757918)
-* **Apple Numbers:** .numbers | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1626) | [Wikidata](https://www.wikidata.org/wiki/Q34275169)
+* **Google Sheets file formats:** .gsheet
+* --> .gsheet | Google Sheeet | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1880) | [Wikidata](https://www.wikidata.org/wiki/Q28757918)
+* **Apple Numbers file formats:** .numbers
+* --> .numbers | Numbers Spreadsheet | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1626) | [Wikidata](https://www.wikidata.org/wiki/Q34275169)
 * **Delimiter separated file formats:** .csv, .tsv
+* --> .csv | Comma-Separated Values | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=179) | [Wikidata](https://www.wikidata.org/wiki/Q935809)
+* --> .tsv | Tabular-Separated Values | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=45) | [Wikidata](https://www.wikidata.org/wiki/Q3513566)
 * **Markup language file formats:** .xml
+* --> .xml | eXtensible Markup Language | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=638) | [Wikidata](https://www.wikidata.org/wiki/Q2115)
 * **Legacy Excel file formats:** .xla, .xls, .xlt
 * --> .xla | Legacy Microsoft Excel Spreadsheet Add-In | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=179) | [Wikidata](https://www.wikidata.org/wiki/Q51800130)
 * --> .xls | Legacy Microsoft Excel Spreadsheet | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=684) | [Wikidata](https://www.wikidata.org/wiki/Q60886160)
@@ -30,7 +35,7 @@
 | Compare | Identical to Convert |  |
 | Archive  | Identical to Convert  | .xlsx (Transtional), .ods |
 
-## CLISC unaccepted conversion file formats
+## CLISC unaccepted file formats for conversion
 * .xla and .xlam are Microsoft Excel Add-in files and cannot contain worksheet cell information. Therefore, they are excluded from conversion but will be copied to the new archive directory, if archiving is selected.
 * .gsheet is only a hyperlink to the file in cloud Google Sheets and cannot be processed. Instead, you receive an alert to manually handle the identified spreadsheet. They will not be copied, if archiving is selected.
 * .numbers is a file format used in the Apple Numbers spreadsheet application, which is an app specific for the macOS and iOS operating systems. I have no experience with or care for the Apple ecosystem. I won't spend time on finding a solution at the moment. They will not be copied, if archiving is selected.
