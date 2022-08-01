@@ -1,4 +1,3 @@
-# Spreadsheet file formats
 * **Office Open XML (Excel) file formats:** .xlam, .xlsb, .xlsm, .xlsx, .xltm, .xltx
 * - .xlam - Office Open XML Macro-Enabled Add-In
 * - .xlsb - Office Open XML Binary Spreadsheet
@@ -19,7 +18,7 @@
 * **Delimiter separated file format:** .csv
 * **Markup language file formats:** .xml
 
-# CLISC accepted file formats
+## CLISC accepted file formats
 | Method  | Input file formats | Output file formats |
 | ------------- | ------------- | ------------- |
 | Count  | .fods, .ods, .ots, .xla, .xlam, .xls, .xlsb, .xlsm, .xlsx (Transitional and Strict), .xlt, .xltm, .xltx  | |
