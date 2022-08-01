@@ -1,4 +1,13 @@
 Welcome to the CLISC wiki!
 
 **Read more about**
+* [What is CLISC](https://github.com/Asbjoedt/CLISC#clisc)
+* [How to use CLISC](https://github.com/Asbjoedt/CLISC#how-to-use)
+* [Dependencies of CLISC](https://github.com/Asbjoedt/CLISC/wiki/Dependencies)
+* [Transform .xlsx Transitional to .xlsx Strict conformance](https://github.com/Asbjoedt/CLISC/wiki/OOXML:-Transitional-to-Strict)
 * [Transform .xlsx Strict to .xlsx Transitional conformance](https://github.com/Asbjoedt/CLISC/wiki/OOXML:-Strict-to-Transitional)
+
+
+**Download**
+
+Download the latest executable version of CLISC [here](https://github.com/Asbjoedt/CLISC/releases).
