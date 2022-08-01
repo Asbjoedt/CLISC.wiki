@@ -18,7 +18,7 @@
 * **Delimiter separated file format:** .csv
 * **Markup language file formats:** .xml
 
-## CLISC accepted file formats
+## CLISC Accepted File Formats
 | Method  | Input file formats | Output file formats |
 | ------------- | ------------- | ------------- |
 | Count  | .fods, .ods, .ots, .xla, .xlam, .xls, .xlsb, .xlsm, .xlsx (Transitional and Strict), .xlt, .xltm, .xltx  | |
