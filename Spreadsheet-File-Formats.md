@@ -19,8 +19,8 @@
 * --> .xlt | Legacy Microsoft Excel Spreadsheet Template | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=44) | [Wikidata](https://www.wikidata.org/wiki/Q66759540)
 * **Other legacy file formats**: .123, .wks, .wk1, .wk2, .wk3, .wk4, .dif, .sxc
 * --> .123, .wks, .wk1, .wk2, .wk3, .wk4 | Lotus 1-2-3 | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=listReport) | [Wikidata](https://www.wikidata.org/wiki/Q60342714)
-* --> .dif | VisiCalc data interchange format | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=72) | [Wikidata](https://www.wikidata.org/wiki/Q5227180)
-* --> .sxc | OpenOffice 1.0 spreadsheet file (Sun XML Calc) | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=746) | [Wikidata](https://www.wikidata.org/wiki/Q29944551)
+* --> .dif | VisiCalc Data Interchange Format | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=72) | [Wikidata](https://www.wikidata.org/wiki/Q5227180)
+* --> .sxc | OpenOffice 1.0 Spreadsheet (Sun XML Calc) | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=746) | [Wikidata](https://www.wikidata.org/wiki/Q29944551)
 
 ## CLISC accepted file formats
 | Method  | Input file formats | Output file formats |
