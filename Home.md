@@ -5,6 +5,7 @@ Welcome to the CLISC wiki!
 * [How to use CLISC](https://github.com/Asbjoedt/CLISC#how-to-use)
 * [Dependencies of CLISC](https://github.com/Asbjoedt/CLISC/wiki/Dependencies)
 * [Spreadsheet file formats](https://github.com/Asbjoedt/CLISC/wiki/Spreadsheet-File-Formats)
+* [Structure of an OOXML spreadsheet](https://github.com/Asbjoedt/CLISC/wiki/OOXML-Structure)
 * [Transform .xlsx Transitional to .xlsx Strict conformance](https://github.com/Asbjoedt/CLISC/wiki/OOXML:-Transitional-to-Strict)
 * [Transform .xlsx Strict to .xlsx Transitional conformance](https://github.com/Asbjoedt/CLISC/wiki/OOXML:-Strict-to-Transitional)
 
