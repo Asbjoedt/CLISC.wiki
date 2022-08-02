@@ -19,9 +19,9 @@ using DocumentFormat.OpenXml.Spreadsheet;
 using (SpreadsheetDocument spreadsheet = SpreadsheetDocument.Open(filepath, false))
 {
     Sheets allSheets = spreadsheet.WorkbookPart.Workbook.Sheets;
-    foreach (Sheet in allSheets)
+    foreach (Sheet aSheet in allSheets)
     {
-        Console.WriteLine(Sheet.Name);
+        Console.WriteLine(aSheet.Name);
     }
 }
 ```
