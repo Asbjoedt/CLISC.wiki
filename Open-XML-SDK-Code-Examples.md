@@ -1,6 +1,6 @@
 Writing code in C# with Open XML SDK.
 
-**Find IDs and names of all worksheets**
+### Find IDs and names of all worksheets
 ```
 using System;
 using DocumentFormat.OpenXml.Packaging;
@@ -17,7 +17,7 @@ using (SpreadsheetDocument spreadsheet = SpreadsheetDocument.Open(filepath, fals
 }
 ```
 
-**Find conformance**
+### Find conformance
 
 The OOXML standard specifies, that strict conformance must be specified in a conformance class, but if the spreadsheet has Transitional conformance it may be specified in the same class, but the conformance class may be left out alltogether and if so, then the spreadsheet defaults to Transitional conformance. Therefore, we have no sure way of determining Transitional conformance. It may only be determined through logic.
 
@@ -60,9 +60,8 @@ using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
     }
 }
 ```
-
-**Find namespaces in WorkbookPart**
-
+### Find namespaces
+Woorkbook
 ```
 using System;
 using DocumentFormat.OpenXml.Packaging;
@@ -77,8 +76,31 @@ using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
     }
 }
 ```
+Worksheets
+```
+using System;
+using DocumentFormat.OpenXml.Packaging;
+using DocumentFormat.OpenXml.Spreadsheet;
+
+using (var spreadsheet = SpreadsheetDocument.Open(file, false))
+{
+    var allSheets = spreadsheet.WorkbookPart.Workbook.Sheets;
+    foreach (Sheet aSheet in allSheets)
+    {
+        Console.WriteLine(aSheet.Name);
+        Worksheet sheet = ((WorksheetPart)spreadsheet.WorkbookPart.GetPartById($"rId{aSheet.SheetId}")).Worksheet;
+
+        var names = sheet.NamespaceDeclarations.ToList();
+        foreach (var name in names)
+        {
+            Console.WriteLine($"Namespace: {name.Value} --> Key: {name.Key}");
+        }
+    }
+}
+```
 Use ```AddNamespaceDeclaration(String, String)``` and ```RemoveNamespaceDeclaration(String)``` to change namespaces.
 
 
-Things you can do to
+### References
+**Things you can do to**
 * [Workbook](https://docs.microsoft.com/en-us/dotnet/api/documentformat.openxml.spreadsheet.workbook?view=openxml-2.8.1)
