@@ -35,7 +35,7 @@ using System;
 using DocumentFormat.OpenXml.Packaging;
 using DocumentFormat.OpenXml.Spreadsheet;
 
-using (var spreadsheet = SpreadsheetDocument.Open(file, false))
+using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
 {
     var info = spreadsheet.WorkbookPart.Workbook;
     if (info != null)
@@ -52,7 +52,11 @@ using (var spreadsheet = SpreadsheetDocument.Open(file, false))
 Another method to find conformance is through the boolean property "StrictRelationshipFound".
 
 ```
-using (var spreadsheet = SpreadsheetDocument.Open(file, false))
+using System;
+using DocumentFormat.OpenXml.Packaging;
+using DocumentFormat.OpenXml.Spreadsheet;
+
+using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
 {
     bool? strict = spreadsheet.StrictRelationshipFound; // a boolean
     if (strict == true)
@@ -62,6 +66,23 @@ using (var spreadsheet = SpreadsheetDocument.Open(file, false))
     else
     {
         Console.WriteLine("transitional");
+    }
+}
+```
+
+**Find namespaces in WorkbookPart**
+
+```
+using System;
+using DocumentFormat.OpenXml.Packaging;
+using DocumentFormat.OpenXml.Spreadsheet;
+
+using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
+{
+    var info = spreadsheet.WorkbookPart.Workbook.NamespaceDeclarations;
+    foreach (var item in info)
+    {
+        Console.WriteLine(item);
     }
 }
 ```
