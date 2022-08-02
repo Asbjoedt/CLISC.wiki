@@ -8,6 +8,7 @@ Welcome to the CLISC wiki!
 * [Structure of an OOXML spreadsheet](https://github.com/Asbjoedt/CLISC/wiki/OOXML-Structure)
 * [Transform .xlsx Transitional to .xlsx Strict conformance](https://github.com/Asbjoedt/CLISC/wiki/OOXML:-Transitional-to-Strict)
 * [Transform .xlsx Strict to .xlsx Transitional conformance](https://github.com/Asbjoedt/CLISC/wiki/OOXML:-Strict-to-Transitional)
+* [Open XML SDK code examples](https://github.com/Asbjoedt/CLISC/wiki/Code-Examples)
 
 
 **Download**
