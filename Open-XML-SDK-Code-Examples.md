@@ -1,5 +1,8 @@
 Writing code in C# with Open XML SDK.
 
+Things you can do to:
+* [Workbook](https://docs.microsoft.com/en-us/dotnet/api/documentformat.openxml.spreadsheet.workbook?view=openxml-2.8.1)
+
 **Find names of all worksheets**
 ```
 using System;
@@ -76,3 +79,4 @@ using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
     }
 }
 ```
+Use ```AddNamespaceDeclaration(String, String)``` and ```RemoveNamespaceDeclaration(String)``` to change namespaces.
