@@ -150,6 +150,41 @@ using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
 }
 ```
 
+### Find all external relationships
+
+```
+using DocumentFormat.OpenXml.Packaging;
+using DocumentFormat.OpenXml.Spreadsheet;
+
+using (SpreadsheetDocument spreadsheet = SpreadsheetDocument.Open(filepath, false))
+{
+    List<ExternalRelationship> extRels = spreadsheet // Find all external relationships
+    .GetAllParts()
+    .SelectMany(p => p.ExternalRelationships)
+    .ToList();
+
+    if (extRels.Count > 0) // If external relationships
+    {
+        int extrel_number = 0;
+        Console.WriteLine($"--> {extRels.Count} external relationships detected");
+        foreach (ExternalRelationship rel in extRels)
+        {
+            extrel_number++;
+            Console.WriteLine($"--> #{extrel_number} external relationship detected");
+            Console.WriteLine($"----> ID: {rel.Id}");
+            Console.WriteLine($"----> Target URI: {rel.Uri}");
+            Console.WriteLine($"----> Relationship type: {rel.RelationshipType}");
+            Console.WriteLine($"----> External: {rel.IsExternal}");
+            Console.WriteLine($"----> Container: {rel.Container}");
+        }
+    }
+    else // If no external relationships, inform user
+    {
+        Console.WriteLine($"--> {extRels.Count} external relationships");
+    }
+}
+```
+
 ### References
 Things you can do to
 * [Workbook](https://docs.microsoft.com/en-us/dotnet/api/documentformat.openxml.spreadsheet.workbook?view=openxml-2.8.1)
