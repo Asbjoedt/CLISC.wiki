@@ -11,8 +11,11 @@ using (SpreadsheetDocument spreadsheet = SpreadsheetDocument.Open(filepath, fals
     Sheets allSheets = spreadsheet.WorkbookPart.Workbook.Sheets;
     foreach (Sheet aSheet in allSheets)
     {
-        Console.WriteLine(aSheet.SheetId.Value);
-        Console.WriteLine(aSheet.Name);
+        Console.WriteLine($"--> ID: {aSheet.SheetId.Value}, Name: {aSheet.Name}");
+    }
+    if (allSheets == null)
+    {
+        Console.WriteLine("--> No worksheets exist");
     }
 }
 ```
@@ -22,7 +25,6 @@ using (SpreadsheetDocument spreadsheet = SpreadsheetDocument.Open(filepath, fals
 The OOXML standard specifies, that strict conformance must be specified in a conformance class, but if the spreadsheet has Transitional conformance it may be specified in the same class, but the conformance class may be left out alltogether and if so, then the spreadsheet defaults to Transitional conformance. Therefore, we have no sure way of determining Transitional conformance. It may only be determined through logic.
 
 ```
-using System;
 using DocumentFormat.OpenXml.Packaging;
 using DocumentFormat.OpenXml.Spreadsheet;
 
@@ -43,7 +45,6 @@ using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
 Another method to find conformance is through the boolean property "StrictRelationshipFound".
 
 ```
-using System;
 using DocumentFormat.OpenXml.Packaging;
 using DocumentFormat.OpenXml.Spreadsheet;
 
@@ -61,9 +62,10 @@ using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
 }
 ```
 ### Find namespaces
+
 Woorkbook
+
 ```
-using System;
 using DocumentFormat.OpenXml.Packaging;
 using DocumentFormat.OpenXml.Spreadsheet;
 
@@ -76,9 +78,10 @@ using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
     }
 }
 ```
+
 Worksheets
+
 ```
-using System;
 using DocumentFormat.OpenXml.Packaging;
 using DocumentFormat.OpenXml.Spreadsheet;
 
