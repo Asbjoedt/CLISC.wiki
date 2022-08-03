@@ -14,11 +14,17 @@ Here follows a list of requirements, which CLISC checks for and performs actions
 
 ## External Relationships
 
+External relationships include linked OLE objects (they are not embedded) and linked cell values fetched from another spreadsheet. Both external relationships relate to files in your local directory, and which relationship will be broken, if the files or spreadsheet is removed from the local directory.
+
 **Risk**
 
+Data from the context of external relationships will be lost, if a spreadsheet is archived, which typically means removing the spreadsheet from it's local environment parameters if the archive is pursuing a data migration strategy.
+
+[Example of data loss](https://docs.microsoft.com/en-us/office/troubleshoot/excel/external-links-calculated-open-workbook-earlier-version-excel)
 
 **Solution**
 
+Remove any external relationships. In the case of linked cell values, keep the actual cell values as the snapshot. In the case of unembedded OLE objects, they should be handled manually and the object should ideally be archived separately and the relationship documented in metadata. Alternative solution is to embed the OLE object.
 
 ### RTD functions
 > Microsoft Office Excel provides a worksheet function, RealTimeData (RTD). This function enables you to call a Component Object Model (COM) Automation server to retrieve data in real time.
