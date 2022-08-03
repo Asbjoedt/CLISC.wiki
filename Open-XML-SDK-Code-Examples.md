@@ -150,4 +150,4 @@ using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
 ### References
 Things you can do to
 * [Workbook](https://docs.microsoft.com/en-us/dotnet/api/documentformat.openxml.spreadsheet.workbook?view=openxml-2.8.1)
-* [Worksheets}(https://docs.microsoft.com/en-us/dotnet/api/documentformat.openxml.spreadsheet.worksheet?view=openxml-2.8.1)
+* [Worksheets](https://docs.microsoft.com/en-us/dotnet/api/documentformat.openxml.spreadsheet.worksheet?view=openxml-2.8.1)
