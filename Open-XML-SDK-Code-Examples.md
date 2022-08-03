@@ -152,6 +152,8 @@ using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
 
 ### Find all external relationships
 
+Check for links to other spreadsheets such as linked values in cells and linked OLE objects (unembedded). It does not check for external data connections. Check for RTD functions is unknown, because I do not have a test sample with RTD functions.
+
 ```
 using DocumentFormat.OpenXml.Packaging;
 using DocumentFormat.OpenXml.Spreadsheet;
