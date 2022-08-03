@@ -93,14 +93,61 @@ using (var spreadsheet = SpreadsheetDocument.Open(file, false))
         var names = sheet.NamespaceDeclarations.ToList();
         foreach (var name in names)
         {
-            Console.WriteLine($"Namespace: {name.Value} --> Key: {name.Key}");
+            Console.WriteLine($"Namespace: {name.Value} --> XML Prefix: {name.Key}");
         }
     }
 }
 ```
 Use ```AddNamespaceDeclaration(String, String)``` and ```RemoveNamespaceDeclaration(String)``` to change namespaces.
 
+### Find all embedded objects (OLE and images)
+
+```
+using DocumentFormat.OpenXml.Packaging;
+using DocumentFormat.OpenXml.Spreadsheet;
+
+using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
+{
+    var list = spreadsheet.WorkbookPart.WorksheetParts.ToList();
+    foreach (var item in list)
+    {
+        int count_ole = item.EmbeddedObjectParts.Count(); // Register the number of OLE
+        int count_image = item.ImageParts.Count(); // Register number of images
+        int count = count_ole + count_image; // Sum
+        if (count == 0) // If no embedded objects, inform user
+        {
+            embedobj_message = $"--> {count} embedded objects detected";
+            Console.WriteLine(embedobj_message);
+            return embedobj_message;
+        }
+        else
+        {
+            embedobj_message = $"--> {count} embedded objects detected";
+            Console.WriteLine(embedobj_message);
+            var embed_ole = item.EmbeddedObjectParts.ToList(); // Register each OLE to a list
+            var embed_image = item.ImageParts.ToList(); // Register each image to a list
+            int embedobj_no = 0;
+            foreach (var part in embed_ole) // Inform user of each object
+            {
+                embedobj_no++;
+                Console.WriteLine($"--> Embedded object #{embedobj_no}");
+                Console.WriteLine($"----> Content Type: {part.ContentType.ToString()}");
+                Console.WriteLine($"----> URI: {part.Uri.ToString()}");
+
+            }
+            foreach (var part in embed_image) // Inform user of each object
+            {
+                embedobj_no++;
+                Console.WriteLine($"--> Embedded object #{embedobj_no}");
+                Console.WriteLine($"----> Content Type: {part.ContentType.ToString()}");
+                Console.WriteLine($"----> URI: {part.Uri.ToString()}");
+            }
+        }
+    }
+}
+```
 
 ### References
-**Things you can do to**
+Things you can do to
 * [Workbook](https://docs.microsoft.com/en-us/dotnet/api/documentformat.openxml.spreadsheet.workbook?view=openxml-2.8.1)
+* [Worksheets}(https://docs.microsoft.com/en-us/dotnet/api/documentformat.openxml.spreadsheet.worksheet?view=openxml-2.8.1)
