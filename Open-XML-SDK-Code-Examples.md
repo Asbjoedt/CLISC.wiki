@@ -103,7 +103,7 @@ using (var spreadsheet = SpreadsheetDocument.Open(file, false))
 ```
 Use ```AddNamespaceDeclaration(String, String)``` and ```RemoveNamespaceDeclaration(String)``` to change namespaces.
 
-### Find all embedded objects (OLE and images)
+### Find embedded objects (OLE and images)
 
 ```
 using DocumentFormat.OpenXml.Packaging;
@@ -150,7 +150,7 @@ using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
 }
 ```
 
-### Find all external relationships
+### Find external relationships
 
 Check for links to other spreadsheets such as linked values in cells and linked OLE objects (unembedded). It does not check for external data connections. Check for RTD functions is unknown, because I do not have a test sample with RTD functions.
 
@@ -187,7 +187,43 @@ using (SpreadsheetDocument spreadsheet = SpreadsheetDocument.Open(filepath, fals
 }
 ```
 
-### References
-Things you can do to
-* [Workbook](https://docs.microsoft.com/en-us/dotnet/api/documentformat.openxml.spreadsheet.workbook?view=openxml-2.8.1)
-* [Worksheets](https://docs.microsoft.com/en-us/dotnet/api/documentformat.openxml.spreadsheet.worksheet?view=openxml-2.8.1)
+### Validate file format
+
+```
+using System.Collections.Generic;
+using DocumentFormat.OpenXml.Packaging;
+using DocumentFormat.OpenXml.Spreadsheet;
+using DocumentFormat.OpenXml.Validation;
+
+using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
+{
+    var validator = new OpenXmlValidator();
+    var validation_errors = validator.Validate(spreadsheet).ToList();
+    int error_count = validation_errors.Count;
+    int error_number = 0;
+
+    if (validation_errors.Any()) // If errors
+    {
+        Console.WriteLine($"--> File format is invalid - Spreadsheet has {error_count} validation errors");
+        foreach (var error in validation_errors)
+        {
+            error_number++;
+            Console.WriteLine($"--> Error {error_number}");
+            Console.WriteLine("----> Description: " + error.Description);
+            Console.WriteLine("----> ErrorType: " + error.ErrorType);
+            Console.WriteLine("----> Node: " + error.Node);
+            Console.WriteLine("----> Path: " + error.Path.XPath);
+            Console.WriteLine("----> Part: " + error.Part.Uri);
+            if (error.RelatedNode != null)
+            {
+                Console.WriteLine("----> Related Node: " + error.RelatedNode);
+                Console.WriteLine("----> Related Node Inner Text: " + error.RelatedNode.InnerText);
+            }
+        }
+    }
+    else // If no errors
+    {
+        Console.WriteLine("--> File format is valid");
+    }
+}
+```
