@@ -1,7 +1,7 @@
 Welcome to the CLISC wiki!
 
 **Read more about**
-* [What is CLISC](https://github.com/Asbjoedt/CLISC#clisc)
+* [What is CLISC](https://github.com/Asbjoedt/CLISC/wiki/What-is-CLISC)
 * [How to use CLISC](https://github.com/Asbjoedt/CLISC#how-to-use)
 * [Dependencies of CLISC](https://github.com/Asbjoedt/CLISC/wiki/Dependencies)
 * [Spreadsheet file formats](https://github.com/Asbjoedt/CLISC/wiki/Spreadsheet-File-Formats)
