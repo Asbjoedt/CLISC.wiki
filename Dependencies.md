@@ -10,7 +10,13 @@ You need to install the program in its default location, if you want to use the 
 
 CommandLineParser is used in passing arguments from the user to the program.
 
-The package is integrated in the executable and free to use.
+The package is integrated in the CLISC executable and free to use.
+
+[Microsoft Excel](https://www.microsoft.com/en-us/microsoft-365/excel), Copyright (c) Microsoft Corporation
+
+Microsoft Excel is used in the archiving method, which converts .xlsx conformance from Transitional to Strict.
+
+You need to install program in its default directory. You need to purchase a license.
 
 [LibreOffice](https://www.libreoffice.org/), Mozilla Public License v2.0
 
@@ -22,10 +28,10 @@ You need to install the program in its default location, if you want to convert 
 
 NPOI is used in conversion from file formats .xls and .xlt.
 
-The package is integrated in the executable and free to use.
+The package is integrated in the CLISC executable and free to use.
 
 [Open XML SDK](https://github.com/OfficeDev/Open-XML-SDK), MIT License, Copyright (c) Microsoft Corporation
 
 Open XML SDK is used in conversion from file formats .xlsm, .xltm, .xlsx and .xltx. The library is also used in the archive methods for validation and how to check for and convert according to data quality requirements, if spreadsheet is .xlsx.
 
-The package is integrated in the executable and free to use.
+The package is integrated in the CLISC executable and free to use.
