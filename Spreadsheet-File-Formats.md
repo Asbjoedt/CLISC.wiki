@@ -1,3 +1,5 @@
+## List of spreadsheet file formats
+
 * **Office Open XML (Excel) file formats:** .xlam, .xlsb, .xlsm, .xlsx, .xltm, .xltx
 * --> .xlam | Office Open XML Macro-Enabled Add-In | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1427) | [Wikidata](https://www.wikidata.org/wiki/Q60342714)
 * --> .xlsb | Office Open XML Binary Spreadsheet | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1387) | [Wikidata](https://www.wikidata.org/wiki/Q66759528)
@@ -26,6 +28,9 @@
 * --> .123, .wks, .wk1, .wk2, .wk3, .wk4 | Lotus 1-2-3 | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=listReport) | [Wikidata](https://www.wikidata.org/wiki/Q60342714)
 * --> .dif | VisiCalc Data Interchange Format | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=72) | [Wikidata](https://www.wikidata.org/wiki/Q5227180)
 * --> .sxc | OpenOffice 1.0 Spreadsheet (Sun XML Calc) | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=746) | [Wikidata](https://www.wikidata.org/wiki/Q29944551)
+
+### Microsoft VBA Office spreadsheet file formats
+[Another list](https://docs.microsoft.com/en-us/office/vba/api/excel.xlfileformat) by Microsoft describing which file formats they accept in VBA programming language when using Office to transform spreadsheets to another file format.
 
 ## CLISC accepted file formats
 | Method  | Input file formats | Output file formats |
