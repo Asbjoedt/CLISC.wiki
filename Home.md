@@ -10,6 +10,7 @@ Welcome to the CLISC wiki!
 * [Transform .xlsx Transitional to .xlsx Strict conformance](https://github.com/Asbjoedt/CLISC/wiki/OOXML:-Transitional-to-Strict)
 * [Transform .xlsx Strict to .xlsx Transitional conformance](https://github.com/Asbjoedt/CLISC/wiki/OOXML:-Strict-to-Transitional)
 * [Convert to Strict using Excel macro](https://github.com/Asbjoedt/CLISC/wiki/Convert-to-Strict-Using-Excel-Macro)
+* [List of conversion packages/libraries](https://github.com/Asbjoedt/CLISC/wiki/List-of-Conversion-Packages-Libraries)
 * [Open XML SDK code examples](https://github.com/Asbjoedt/CLISC/wiki/Open-XML-SDK-Code-Examples)
 * [Excel Interop code examples](https://github.com/Asbjoedt/CLISC/wiki/Excel-Interop-Code-Examples)
 
