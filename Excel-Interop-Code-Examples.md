@@ -1,4 +1,4 @@
-Writing code in C# with Excel Interop.
+Writing code in C# with [Excel Interop](https://www.nuget.org/packages/Microsoft.Office.Interop.Excel/).
 
 ### All code examples begin and end with
 
