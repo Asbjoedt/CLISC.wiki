@@ -9,9 +9,9 @@ Excel.Workbook wb = app.Workbooks.Open(input_filepath); // Create workbook insta
 
 [ANY CODE EXAMPLE]
 
+wb.Save(); // Save workbook
 wb.Close(); // Close workbook
 app.Quit(); // Quit Excel application
-
 ```
 
 ### Find if spreadsheet has sheets
@@ -37,8 +37,6 @@ if (count_conn > 0)
     count_conn = wb.Connections.Count;
     Console.WriteLine("--> Data connections detected and removed");
 }
-
-wb.Save(); // Save workbook
 ```
 
 ### Remove author, subject and comments from file property details
@@ -52,8 +50,6 @@ if (wb.Author != "" || wb.Subject != "" || wb.Comments != "") // Inform user of 
 wb.Author = ""; // Remove author information
 wb.Subject = ""; // Remove subject information
 wb.Comments = ""; // Remove comments information
-
-wb.Save(); // Save workbook
 ```
 
 
@@ -61,4 +57,5 @@ wb.Save(); // Save workbook
 
 ```
 wb.SaveAs(filepath, 61); // Save workbook as .xlsx Strict
+wb.Save(); // You can delete this line, you do not need to save again
 ```
