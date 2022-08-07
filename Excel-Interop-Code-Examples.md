@@ -42,13 +42,15 @@ if (count_conn > 0)
 ### Remove author, subject and comments from file property details
 
 ```
-if (wb.Author != "" || wb.Subject != "" || wb.Comments != "") // Inform user of removal of file property details
+if (wb.Author != "" || wb.Title != "" || wb.Subject != "" || wb.Keywords != "" || wb.Comments != "") // Inform user of removal of file property details
 {
     Console.WriteLine("--> Removed file property details");
 }
 
 wb.Author = ""; // Remove author information
+wb.Title = ""; // Remove title information
 wb.Subject = ""; // Remove subject information
+wb.Keywords = ""; // Remove keywords information
 wb.Comments = ""; // Remove comments information
 ```
 
