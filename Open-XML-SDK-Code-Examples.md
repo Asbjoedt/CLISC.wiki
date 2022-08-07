@@ -1,4 +1,4 @@
-Writing code in C# with Open XML SDK.
+Writing code in C# with [Open XML SDK](https://www.nuget.org/packages/DocumentFormat.OpenXml).
 
 ### Find IDs and names of all worksheets
 ```
