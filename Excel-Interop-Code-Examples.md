@@ -14,6 +14,16 @@ app.Quit(); // Quit Excel application
 
 ```
 
+### Find if spreadsheet has sheets
+
+```
+int count = wb.Worksheets.Count;
+if (count = 0)
+{
+    Console.WriteLine("Spreadsheet has no sheets");
+}
+```
+
 ### Find and remove data connections
 ```
 int count_conn = wb.Connections.Count;
