@@ -56,10 +56,11 @@ wb.Keywords = ""; // Remove keywords information
 wb.Comments = ""; // Remove comments information
 ```
 
-
 ### Convert to .xlsx Strict
 
 ```
 wb.SaveAs(filepath, 61); // Save workbook as .xlsx Strict
 wb.Save(); // You can delete this line, you do not need to save again
 ```
+
+If the spreadsheet has embedded files (OLE objects), then the above code will not transform the namespaces of the embedded objects from Transitional to Strict namespaces. This should be considered a bug in Excel.
