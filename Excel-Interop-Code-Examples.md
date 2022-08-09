@@ -56,6 +56,27 @@ wb.Keywords = ""; // Remove keywords information
 wb.Comments = ""; // Remove comments information
 ```
 
+### Find and replace RTD functions with cell values
+
+```
+foreach (Excel.Worksheet sheet in wb.Sheets)
+{
+    Excel.Range range = (Excel.Range)sheet.UsedRange.SpecialCells(Excel.XlCellType.xlCellTypeFormulas); // Find range
+    foreach (Excel.Range cell in range.Cells) // Loop each cell in range
+    {
+        var value = cell.Value2; // Store cell value
+        string formula = cell.Formula.ToString(); // Transfer formula to string
+        string hit = formula.Substring(0, 4); // Transfer first 4 characters of formula to string
+
+        if (hit == "=RTD") // If formula begins with "=RTD"
+        {
+            cell.Formula = ""; // Delete formula
+            cell.Value2 = value; // Write stored cell value to cell
+        }
+    }
+}
+```
+
 ### Find OLE objects
 
 ```
