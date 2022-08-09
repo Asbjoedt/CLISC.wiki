@@ -56,6 +56,20 @@ wb.Keywords = ""; // Remove keywords information
 wb.Comments = ""; // Remove comments information
 ```
 
+### Find OLE objects
+
+```
+foreach (Excel.Worksheet sheet in wb.Sheets) // Loop over all sheets
+{
+    Excel.OLEObjects ole = (Excel.OLEObjects)sheet.OLEObjects(); // Find OLE objects in sheet
+    int ole_count = ole.Count; // Count OLE objects in sheet
+    if (count_conn > 0) // If any
+    {
+        Console.WriteLine($"--> {ole_count} OLE objects detected in sheet {sheet.Name}. Extract objects manually.");
+    }
+}
+```
+
 ### Convert to .xlsx Strict
 
 ```
