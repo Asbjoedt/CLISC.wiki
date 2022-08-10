@@ -1,6 +1,6 @@
 Writing code in C# with [Open XML SDK](https://www.nuget.org/packages/DocumentFormat.OpenXml).
 
-### Find IDs and names of all worksheets
+# Find IDs and names of all worksheets
 ```
 using System;
 using DocumentFormat.OpenXml.Packaging;
@@ -20,7 +20,7 @@ using (SpreadsheetDocument spreadsheet = SpreadsheetDocument.Open(filepath, fals
 }
 ```
 
-### Find conformance
+# Find conformance
 
 The OOXML standard specifies, that strict conformance must be specified in a conformance class, but if the spreadsheet has Transitional conformance it may be specified in the same class, but the conformance class may be left out alltogether and if so, then the spreadsheet defaults to Transitional conformance. Therefore, we have no sure way of determining Transitional conformance. It may only be determined through logic.
 
@@ -61,7 +61,7 @@ using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
     }
 }
 ```
-### Find namespaces
+# Find namespaces
 
 Woorkbook
 
@@ -103,7 +103,7 @@ using (var spreadsheet = SpreadsheetDocument.Open(file, false))
 ```
 Use ```AddNamespaceDeclaration(String, String)``` and ```RemoveNamespaceDeclaration(String)``` to change namespaces.
 
-### Find embedded objects (OLE and images)
+# Find embedded objects (OLE and images)
 
 ```
 using DocumentFormat.OpenXml.Packaging;
@@ -150,7 +150,7 @@ using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
 }
 ```
 
-### Find external relationships
+# Find external relationships
 
 Check for links to other spreadsheets such as linked values in cells and linked OLE objects (unembedded). It does not check for external data connections. Check for RTD functions is unknown, because I do not have a test sample with RTD functions.
 
@@ -187,7 +187,7 @@ using (SpreadsheetDocument spreadsheet = SpreadsheetDocument.Open(filepath, fals
 }
 ```
 
-### Validate file format
+# Validate file format
 
 ```
 using System.Collections.Generic;
@@ -228,7 +228,7 @@ using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
 }
 ```
 
-### Find hyperlinks
+# Find hyperlinks
 
 ```
 using (SpreadsheetDocument spreadsheet = SpreadsheetDocument.Open(filepath, false))
