@@ -24,12 +24,6 @@ LibreOffice is used in conversion to and from file formats .fods, .ods, .ots and
 
 You need to install the program in its default location, if you want to convert the above file formats or you want to use the archive methods. The program is free software.
 
-[NPOI](https://github.com/nissl-lab/npoi), Apache License 2.0, no changes
-
-NPOI is used in conversion from file formats .xls and .xlt.
-
-The package is integrated in the CLISC executable and free to use.
-
 [Open XML SDK](https://github.com/OfficeDev/Open-XML-SDK), MIT License, Copyright (c) Microsoft Corporation
 
 Open XML SDK is used in conversion from file formats .xlsm, .xltm, .xlsx and .xltx. The library is also used in the archive methods for validation and how to check for and convert according to data quality requirements, if spreadsheet is .xlsx.
