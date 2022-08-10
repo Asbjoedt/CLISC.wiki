@@ -41,6 +41,48 @@ if (count_conn > 0)
 }
 ```
 
+### Find and replace external cell chains with cell values
+
+This code finds and replaces the formula of cells with chains with the values. It does not remove the registry of the external chain, which causes an error when converting the file to .ods.
+
+```
+bool hasChain = false;
+foreach (Excel.Worksheet sheet in wb.Sheets)
+{
+    Excel.Range range = (Excel.Range)sheet.UsedRange.SpecialCells(Excel.XlCellType.xlCellTypeFormulas); // Find range
+    foreach (Excel.Range cell in range.Cells)
+    {
+        string address = cell.Address;
+        var value = cell.Value2;
+        string formula = cell.Formula.ToString();
+        string hit = formula.Substring(0, 2); // Transfrer first 4 characters to string
+        if (hit == "='")
+        {
+            hasChain = true;
+            cell.Formula = "";
+            cell.Value2 = value;
+        }
+    }
+}
+if (hasChain == true)
+{
+    Console.WriteLine("--> External cell chains detected and replaced with cell values"); // Inform user
+}
+```
+
+Alternative method below. However it causes same error and [supposedly](https://stackoverflow.com/questions/41679054/break-all-links-in-excel-workbook) generates errors if the external chain is used in certain formulas i.e. SUMIF. It can be repaired by creating a named range with value 1 and adding "*1" to the end of formulas. The code example below does not include this.
+
+```
+Array links = (Array)((object)wb.LinkSources());
+if (links != null)
+{
+    foreach (string link in (Array)links)
+    {
+        wb.BreakLink(link, Excel.XlLinkType.xlLinkTypeExcelLinks);
+    }
+}
+```
+
 ### Remove author, subject and comments from file property details
 
 ```
