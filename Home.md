@@ -2,10 +2,11 @@ Welcome to the CLISC wiki!
 
 **Read more about**
 * [What is CLISC](https://github.com/Asbjoedt/CLISC/wiki/What-is-CLISC)
-* [How to use CLISC](https://github.com/Asbjoedt/CLISC#how-to-use)
+* [How to use CLISC](https://github.com/Asbjoedt/CLISC/wiki/How-to-Use-CLISC)
 * [Dependencies of CLISC](https://github.com/Asbjoedt/CLISC/wiki/Dependencies)
 * [Spreadsheet file formats](https://github.com/Asbjoedt/CLISC/wiki/Spreadsheet-File-Formats)
 * [What is archival data quality for spreadsheets](https://github.com/Asbjoedt/CLISC/wiki/Archival-Data-Quality)
+* [Compare spreadsheets](https://github.com/Asbjoedt/CLISC/wiki/Compare-Spreadsheets)
 * [Structure of an OOXML spreadsheet](https://github.com/Asbjoedt/CLISC/wiki/OOXML:-Structure)
 * [Transform .xlsx Transitional to .xlsx Strict conformance](https://github.com/Asbjoedt/CLISC/wiki/OOXML:-Transitional-to-Strict)
 * [Transform .xlsx Strict to .xlsx Transitional conformance](https://github.com/Asbjoedt/CLISC/wiki/OOXML:-Strict-to-Transitional)
