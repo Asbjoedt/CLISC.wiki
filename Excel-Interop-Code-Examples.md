@@ -45,12 +45,11 @@ if (count_conn > 0)
 This code finds and replaces the formula of cells with chains with the values. It does not remove the registry of the external chain, which causes an error when converting the file to .ods.
 
 ```
-bool hasChain = false;
 foreach (Excel.Worksheet sheet in wb.Sheets)
 {
     try
     {
-        Excel.Range range = (Excel.Range)sheet.UsedRange.SpecialCells(Excel.XlCellType.xlCellTypeFormulas); // Find range
+        Excel.Range range = (Excel.Range)sheet.UsedRange.SpecialCells(Excel.XlCellType.xlCellTypeFormulas);
         foreach (Excel.Range cell in range.Cells)
         {
             var value = cell.Value2;
@@ -100,7 +99,6 @@ wb.Comments = ""; // Remove comments information
 ### Find and replace RTD functions with cell values
 
 ```
-bool hasRTD = false;
 foreach (Excel.Worksheet sheet in wb.Sheets)
 {
     try
