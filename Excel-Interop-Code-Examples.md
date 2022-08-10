@@ -22,7 +22,7 @@ app.Quit(); // Quit Excel application
 int count = wb.Worksheets.Count;
 if (count = 0)
 {
-    Console.WriteLine("Spreadsheet has no sheets");
+    Console.WriteLine("--> Spreadsheet has no sheets");
 }
 ```
 
@@ -37,7 +37,6 @@ if (count_conn > 0)
         i = i - 1;
     }
     count_conn = wb.Connections.Count;
-    Console.WriteLine("--> Data connections detected and removed");
 }
 ```
 
@@ -49,24 +48,25 @@ This code finds and replaces the formula of cells with chains with the values. I
 bool hasChain = false;
 foreach (Excel.Worksheet sheet in wb.Sheets)
 {
-    Excel.Range range = (Excel.Range)sheet.UsedRange.SpecialCells(Excel.XlCellType.xlCellTypeFormulas);
-    foreach (Excel.Range cell in range.Cells)
+    try
     {
-        string address = cell.Address;
-        var value = cell.Value2;
-        string formula = cell.Formula.ToString();
-        string hit = formula.Substring(0, 2); // Transfrer first 4 characters to string
-        if (hit == "='")
+        Excel.Range range = (Excel.Range)sheet.UsedRange.SpecialCells(Excel.XlCellType.xlCellTypeFormulas); // Find range
+        foreach (Excel.Range cell in range.Cells)
         {
-            hasChain = true;
-            cell.Formula = "";
-            cell.Value2 = value;
+            var value = cell.Value2;
+            string formula = cell.Formula.ToString();
+            string hit = formula.Substring(0, 2); // Transfer first 2 characters to string
+            if (hit == "='")
+            {
+                cell.Formula = "";
+                cell.Value2 = value;
+            }
         }
     }
-}
-if (hasChain == true)
-{
-    Console.WriteLine("--> External cell chains detected and replaced with cell values"); // Inform user
+    catch (System.Runtime.InteropServices.COMException) // Catch if no formulas in range
+    {
+        // Do nothing
+    }
 }
 ```
 
@@ -100,20 +100,27 @@ wb.Comments = ""; // Remove comments information
 ### Find and replace RTD functions with cell values
 
 ```
+bool hasRTD = false;
 foreach (Excel.Worksheet sheet in wb.Sheets)
 {
-    Excel.Range range = (Excel.Range)sheet.UsedRange.SpecialCells(Excel.XlCellType.xlCellTypeFormulas);
-    foreach (Excel.Range cell in range.Cells) // Loop each cell in range
+    try
     {
-        var value = cell.Value2; // Store cell value
-        string formula = cell.Formula.ToString(); // Transfer formula to string
-        string hit = formula.Substring(0, 4); // Transfer first 4 characters of formula to string
-
-        if (hit == "=RTD") // If formula begins with "=RTD"
+        Excel.Range range = (Excel.Range)sheet.UsedRange.SpecialCells(Excel.XlCellType.xlCellTypeFormulas);
+        foreach (Excel.Range cell in range.Cells)
         {
-            cell.Formula = ""; // Delete formula
-            cell.Value2 = value; // Write stored cell value to cell
+            var value = cell.Value2;
+            string formula = cell.Formula.ToString();
+            string hit = formula.Substring(0, 4); // Transfer first 4 characters to string
+            if (hit == "=RTD")
+            {
+                cell.Formula = "";
+                cell.Value2 = value;
+            }
         }
+    }
+    catch (System.Runtime.InteropServices.COMException) // Catch if no formulas in range
+    {
+        // Do nothing
     }
 }
 ```
@@ -125,7 +132,7 @@ foreach (Excel.Worksheet sheet in wb.Sheets) // Loop over all sheets
 {
     Excel.OLEObjects ole = (Excel.OLEObjects)sheet.OLEObjects(); // Find OLE objects in sheet
     int ole_count = ole.Count; // Count OLE objects in sheet
-    if (count_conn > 0) // If any
+    if (ole_count > 0) // If any
     {
         Console.WriteLine($"--> {ole_count} OLE objects detected in sheet {sheet.Name}. Extract objects manually.");
     }
