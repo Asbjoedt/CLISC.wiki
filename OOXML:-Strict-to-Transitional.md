@@ -2,10 +2,10 @@ Essentially a Strict .xlsx is identical to a Transitional .xlsx in terms of the 
 
 However, the same is not true when converting from .xlsx Transitional to .xlsx Strict, because Transitional conformance allows compatibility with legacy Excel file formats. Read how to convert from [Transitional to Strict](https://github.com/Asbjoedt/CLISC/wiki/OOXML:-Transitional-to-Strict) <- in this article.
 
-## XML changes
+# XML changes
 To convert a .xlsx spreadsheet saved in Strict conformance to .xlsx in Transitional conformance, the following changes to the spreadsheet's XML are necessary. To reach the spreadsheet's XML code, rename the file with suffix ".zip" and then unzip the folder. Commit the following changes to the XML code of a Strict .xlsx spreadsheet to change from Strict to Transitional conformance.
 
-### Namespaces
+## Namespaces
 In `[Content_Types].xml` and any file in folders `xl` and `xl/worksheets`:
 
 **Replace**
@@ -29,7 +29,7 @@ In any file in folder `/xl/theme` e.g. `theme1.xml`:
 with 
 `http://schemas.openxmlformats.org/drawingml/2006/main`
 
-### Workbook conformance class
+## Workbook conformance class
 In `workbook.xml` before tag `<fileVersion`:
 
 `conformance="strict">`
@@ -41,7 +41,7 @@ with
 
 `conformance="strict"` could be deleted alltogether since no appearance of conformance class means by default the spreadsheet is transitional, but I prefer to have it explicit.
 
-### urn:schemas
+## urn:schemas
 Any file in folder `xl/worksheets` e.g. `sheet1.xml`:
 
 **Delete**
