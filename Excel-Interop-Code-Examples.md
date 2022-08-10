@@ -1,6 +1,8 @@
 Writing code in C# with [Excel Interop](https://www.nuget.org/packages/Microsoft.Office.Interop.Excel/).
 
-### All code examples begin and end with
+# General
+
+All code examples begin and end with this code.
 
 ```
 using Excel = Microsoft.Office.Interop.Excel;
@@ -16,7 +18,7 @@ wb.Close(); // Close workbook
 app.Quit(); // Quit Excel application
 ```
 
-### Find if spreadsheet has sheets
+# Find if spreadsheet has sheets
 
 ```
 int count = wb.Worksheets.Count;
@@ -26,7 +28,7 @@ if (count = 0)
 }
 ```
 
-### Find and remove data connections
+# Find and remove data connections
 ```
 int count_conn = wb.Connections.Count;
 if (count_conn > 0)
@@ -40,7 +42,7 @@ if (count_conn > 0)
 }
 ```
 
-### Find and replace external cell chains with cell values
+# Find and replace external cell chains with their cell values
 
 This code finds and replaces the formula of cells with chains with the values. It does not remove the registry of the external chain, which causes an error when converting the file to .ods.
 
@@ -82,7 +84,7 @@ if (links != null)
 }
 ```
 
-### Remove author, subject and comments from file property details
+# Remove information from file property details
 
 ```
 if (wb.Author != "" || wb.Title != "" || wb.Subject != "" || wb.Keywords != "" || wb.Comments != "")
@@ -96,7 +98,7 @@ wb.Keywords = ""; // Remove keywords information
 wb.Comments = ""; // Remove comments information
 ```
 
-### Find and replace RTD functions with cell values
+# Find and replace RTD functions with cell values
 
 ```
 foreach (Excel.Worksheet sheet in wb.Sheets)
@@ -123,7 +125,7 @@ foreach (Excel.Worksheet sheet in wb.Sheets)
 }
 ```
 
-### Find OLE objects
+# Find OLE objects
 
 ```
 foreach (Excel.Worksheet sheet in wb.Sheets) // Loop over all sheets
@@ -137,7 +139,7 @@ foreach (Excel.Worksheet sheet in wb.Sheets) // Loop over all sheets
 }
 ```
 
-### Convert to .xlsx Strict
+# Convert to .xlsx Strict
 
 ```
 wb.SaveAs(filepath, 61); // Save workbook as .xlsx Strict
