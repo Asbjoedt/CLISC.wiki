@@ -1,6 +1,6 @@
 List of libraries and packages that can be used to convert and manipulate spreadsheet files programmatically.
 
-### For C#
+# For C#
 
 **Free**
 * [Closed XML](https://www.nuget.org/packages/ClosedXML)
@@ -16,7 +16,7 @@ List of libraries and packages that can be used to convert and manipulate spread
 * [Syncfusion](https://www.nuget.org/packages/Syncfusion.XlsIO.Net.Core)
 
 
-### For Java
+# For Java
 
 **Free**
 * [Apache POI](https://poi.apache.org/)
