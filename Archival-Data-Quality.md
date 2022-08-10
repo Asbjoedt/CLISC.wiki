@@ -1,10 +1,27 @@
-## Introduction
+# Introduction
 
 Archiving preserves data for prosterity. The goal of archiving documents is to take a snapshot of the data as they were at the time of archiving. Then, the documents may at a later time be made accessible to a user, either the original data producer, a researcher or anyone interested, who have legitimate access rights to the documents. Ideally, the document should be as similar as possible to the original document, they were copied from, both in content and structure, but technical changes may be performed by the archive in order to ensure persistent accessibility to the document throughout changing technological landscapes. This may result in data loss, but if so it must be reduced to the minimum and it must be documented.
 
 Here follows a list of requirements, which CLISC checks for and performs actions to the archived spreadsheet in order to make sure the spreadsheet meets the necessary data quality level for long-term storage. If archiving is not selected when using CLISC, the list of requirements will not be followed.
 
-## Archival requirements
+# Archival requirements
+
+
+## Must have data
+
+Spreadsheets containing zero data have no value for later reuse and hence no value for archiving.
+
+**Risk**
+
+There's two risks for spreadsheets, either having no sheets or no cells with data. Fortunately, Excel does not allow user to save a spreadsheet without any sheets and a COM exception is also thrown when using Excel Interop.
+
+> System.Runtime.InteropServices.COMException: 'The project folder must have at least one visible worksheet.
+
+However, other ways of deleting the sheets without using Excel might exist, and secondly in Excel saving a spreadsheet without any cell values is allowed.
+
+**Solution**
+
+Check for number of sheets (minimum one) and check for presense of cell value in any sheet in the spreadsheet (minimum one).
 
 ## Embedded objects
 
