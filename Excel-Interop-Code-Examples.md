@@ -49,7 +49,7 @@ This code finds and replaces the formula of cells with chains with the values. I
 bool hasChain = false;
 foreach (Excel.Worksheet sheet in wb.Sheets)
 {
-    Excel.Range range = (Excel.Range)sheet.UsedRange.SpecialCells(Excel.XlCellType.xlCellTypeFormulas); // Find range
+    Excel.Range range = (Excel.Range)sheet.UsedRange.SpecialCells(Excel.XlCellType.xlCellTypeFormulas);
     foreach (Excel.Range cell in range.Cells)
     {
         string address = cell.Address;
@@ -90,7 +90,6 @@ if (wb.Author != "" || wb.Title != "" || wb.Subject != "" || wb.Keywords != "" |
 {
     Console.WriteLine("--> Removed file property details");
 }
-
 wb.Author = ""; // Remove author information
 wb.Title = ""; // Remove title information
 wb.Subject = ""; // Remove subject information
@@ -103,7 +102,7 @@ wb.Comments = ""; // Remove comments information
 ```
 foreach (Excel.Worksheet sheet in wb.Sheets)
 {
-    Excel.Range range = (Excel.Range)sheet.UsedRange.SpecialCells(Excel.XlCellType.xlCellTypeFormulas); // Find range
+    Excel.Range range = (Excel.Range)sheet.UsedRange.SpecialCells(Excel.XlCellType.xlCellTypeFormulas);
     foreach (Excel.Range cell in range.Cells) // Loop each cell in range
     {
         var value = cell.Value2; // Store cell value
