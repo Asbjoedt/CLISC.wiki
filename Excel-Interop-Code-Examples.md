@@ -171,6 +171,11 @@ foreach (Excel.Worksheet sheet in wb.Sheets) // Loop over all sheets
 }
 ```
 
+# Make first sheet the active sheet (not working)
+```
+((Excel.Worksheet)app.ActiveWorkbook.Sheets[1]).Select();
+```
+
 # Convert to .xlsx Strict
 
 ```
