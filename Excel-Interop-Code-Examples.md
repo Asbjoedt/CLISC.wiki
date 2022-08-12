@@ -28,6 +28,38 @@ if (count = 0)
 }
 ```
 
+# Find if any cell values exist
+
+```
+int used_cells_count = 0;
+foreach (Excel.Worksheet sheet in wb.Sheets)
+{
+    try
+    {
+        Excel.Range range = (Excel.Range)sheet.UsedRange;
+        foreach (Excel.Range cell in range.Cells)
+        {
+            var value = cell.Value2;
+            if (value != null)
+            {
+                used_cells_count++;
+            }
+        }
+    }
+    catch (System.Runtime.InteropServices.COMException) // Catch if cell has no value
+    {
+        // Do nothing
+    }
+    finally
+    {
+        if (used_cells_count == 0)
+        {
+            Console.WriteLine("--> No cell values detected. Exempt spreadsheet from archiving");
+        }
+    }
+}
+```
+
 # Find and remove data connections
 ```
 int count_conn = wb.Connections.Count;
