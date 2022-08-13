@@ -9,7 +9,7 @@ using Excel = Microsoft.Office.Interop.Excel;
 
 Excel.Application app = new Excel.Application(); // Create Excel object instance
 app.DisplayAlerts = false; // Don't display any Excel prompts
-Excel.Workbook wb = app.Workbooks.Open(input_filepath); // Create workbook instance
+Excel.Workbook wb = app.Workbooks.Open(input_filepath, Password: "'", WriteResPassword: "'", IgnoreReadOnlyRecommended: true, Notify: false); // Create workbook instance
 
 [ANY CODE EXAMPLE]
 
