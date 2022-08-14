@@ -1,4 +1,36 @@
-Writing code in C# with [Open XML SDK](https://www.nuget.org/packages/DocumentFormat.OpenXml).
+Writing code in C# with [Open XML SDK](https://www.nuget.org/packages/DocumentFormat.OpenXml).´
+
+# Check if any cell values exist
+
+```
+using DocumentFormat.OpenXml.Packaging;
+using DocumentFormat.OpenXml.Spreadsheet;
+
+using (SpreadsheetDocument spreadsheet = SpreadsheetDocument.Open(filepath, false))
+{
+    bool hascellvalue = false;
+    WorkbookPart wbPart = spreadsheet.WorkbookPart;
+    DocumentFormat.OpenXml.Spreadsheet.Sheets allSheets = wbPart.Workbook.Sheets;
+    if (allSheets != null)
+    {
+        foreach (Sheet aSheet in allSheets)
+        {
+            WorksheetPart wsp = (WorksheetPart)spreadsheet.WorkbookPart.GetPartById(aSheet.Id);
+            DocumentFormat.OpenXml.Spreadsheet.Worksheet worksheet = wsp.Worksheet;
+            var rows = worksheet.GetFirstChild<SheetData>().Elements<Row>();
+            int row_count = rows.Count();
+            if (row_count > 0)
+            {
+                hascellvalue = true;
+            }
+        }
+        if (hascellvalue == true)
+        {
+            Console.WriteLine("--> Cell value detected");
+        }
+    }
+}
+```
 
 # Find IDs and names of all worksheets
 ```
