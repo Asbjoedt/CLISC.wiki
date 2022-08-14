@@ -187,6 +187,42 @@ using (SpreadsheetDocument spreadsheet = SpreadsheetDocument.Open(filepath, fals
 }
 ```
 
+# Find RTD functions
+
+```
+using DocumentFormat.OpenXml.Packaging;
+using DocumentFormat.OpenXml.Spreadsheet;
+
+using (SpreadsheetDocument spreadsheet = SpreadsheetDocument.Open(filepath, false))
+{
+    WorkbookPart wbPart = spreadsheet.WorkbookPart;
+    DocumentFormat.OpenXml.Spreadsheet.Sheets allSheets = wbPart.Workbook.Sheets;
+    foreach (Sheet aSheet in allSheets)
+    {
+        WorksheetPart wsp = (WorksheetPart)spreadsheet.WorkbookPart.GetPartById(aSheet.Id);
+        DocumentFormat.OpenXml.Spreadsheet.Worksheet worksheet = wsp.Worksheet;
+        var rows = worksheet.GetFirstChild<SheetData>().Elements<Row>(); // Find all rows
+        foreach (var row in rows)
+        {
+            var cells = row.Elements<Cell>();
+            foreach (Cell cell in cells)
+            {
+                if (cell.CellFormula != null)
+                {
+                    string formula = cell.CellFormula.InnerText;
+                    string hit = formula.Substring(0, 3); // Transfer first 3 characters to string
+                    if (hit == "RTD")
+                    {
+                        rtd_functions++;
+                        Console.WriteLine($"--> RTD function in sheet \"{aSheet.Name}\" cell {cell.CellReference} detected");
+                    }
+                }
+            }
+        }
+    }
+}
+```
+
 # Validate file format
 
 ```
