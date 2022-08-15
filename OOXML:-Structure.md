@@ -5,6 +5,15 @@
 **Source**
 * [Getting started with OpenXML](https://www.todaysoftmag.com/article/848/getting-started-with-openxml)
 
+# Data types
+* **Boolean**, serialized in XML as "b"
+* **Date**, serialized in XML as "d"
+* **Error**, serialized in XML as "e"
+* **InlineString**, serialized in XML as "InlineStr"
+* **Number**, serialized in XML as "n"
+* **SharedString**, serialized in XML as "s"
+* **String**, serialized in XML as "str"
+
 # Standards
 * [ISO/IEC 29500-1:2016 - Part 1: Fundamentals and Markup Language Reference](https://www.iso.org/standard/71691.html)
 * [ISO/IEC 29500-2:2021 - Part 2: Open packaging conventions](https://www.iso.org/standard/77818.html)
