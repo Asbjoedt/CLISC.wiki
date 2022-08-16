@@ -1,4 +1,4 @@
-Writing code in C# with [Open XML SDK](https://www.nuget.org/packages/DocumentFormat.OpenXml).´
+Writing code in C# with [Open XML SDK](https://www.nuget.org/packages/DocumentFormat.OpenXml).
 
 # Check if any cell values exist
 
@@ -148,32 +148,35 @@ using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
     {
         int count_ole = item.EmbeddedObjectParts.Count(); // Register the number of OLE
         int count_image = item.ImageParts.Count(); // Register number of images
-        int count = count_ole + count_image; // Sum
-        if (count == 0) // If no embedded objects, inform user
+        int count_3d = item.Model3DReferenceRelationshipParts.Count(); // Register number of 3D models
+        int count_embedobj = count_ole + count_image + count_3d; // Sum
+
+        if (count_embedobj > 0) // If embedded objects
         {
-            embedobj_message = $"--> {count} embedded objects detected";
-            Console.WriteLine(embedobj_message);
-            return embedobj_message;
-        }
-        else
-        {
-            embedobj_message = $"--> {count} embedded objects detected";
-            Console.WriteLine(embedobj_message);
+            Console.WriteLine($"--> {count_embedobj} embedded objects detected");
             var embed_ole = item.EmbeddedObjectParts.ToList(); // Register each OLE to a list
             var embed_image = item.ImageParts.ToList(); // Register each image to a list
-            int embedobj_no = 0;
-            foreach (var part in embed_ole) // Inform user of each object
+            var embed_3d = item.Model3DReferenceRelationshipParts.ToList(); // Register each 3D model to a list
+            int embedobj_number = 0;
+            foreach (var part in embed_ole) // Inform user of each OLE object
             {
-                embedobj_no++;
-                Console.WriteLine($"--> Embedded object #{embedobj_no}");
+                embedobj_number++;
+                Console.WriteLine($"--> Embedded object #{embedobj_number}");
                 Console.WriteLine($"----> Content Type: {part.ContentType.ToString()}");
                 Console.WriteLine($"----> URI: {part.Uri.ToString()}");
 
             }
-            foreach (var part in embed_image) // Inform user of each object
+            foreach (var part in embed_image) // Inform user of each image object
             {
-                embedobj_no++;
-                Console.WriteLine($"--> Embedded object #{embedobj_no}");
+                embedobj_number++;
+                Console.WriteLine($"--> Embedded object #{embedobj_number}");
+                Console.WriteLine($"----> Content Type: {part.ContentType.ToString()}");
+                Console.WriteLine($"----> URI: {part.Uri.ToString()}");
+            }
+            foreach (var part in embed_3d) // Inform user of each 3D object
+            {
+                embedobj_number++;
+                Console.WriteLine($"--> Embedded object #{embedobj_number}");
                 Console.WriteLine($"----> Content Type: {part.ContentType.ToString()}");
                 Console.WriteLine($"----> URI: {part.Uri.ToString()}");
             }
@@ -276,7 +279,8 @@ using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
         foreach (var error in validation_errors)
         {
             error_number++;
-            Console.WriteLine($"--> Error {error_number}");
+            Console.WriteLine("--> Error " + error_number);
+            Console.WriteLine("----> Id: " + error.Id);
             Console.WriteLine("----> Description: " + error.Description);
             Console.WriteLine("----> ErrorType: " + error.ErrorType);
             Console.WriteLine("----> Node: " + error.Node);
