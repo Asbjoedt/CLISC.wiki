@@ -135,7 +135,7 @@ using (var spreadsheet = SpreadsheetDocument.Open(file, false))
 ```
 Use ```AddNamespaceDeclaration(String, String)``` and ```RemoveNamespaceDeclaration(String)``` to change namespaces.
 
-# Find embedded objects (OLE and images)
+# Find embedded objects (OLE, images and 3D models)
 
 ```
 using DocumentFormat.OpenXml.Packaging;
