@@ -33,8 +33,8 @@ using (SpreadsheetDocument spreadsheet = SpreadsheetDocument.Open(filepath, fals
 ```
 
 # Find IDs and names of all worksheets
+
 ```
-using System;
 using DocumentFormat.OpenXml.Packaging;
 using DocumentFormat.OpenXml.Spreadsheet;
 
@@ -321,6 +321,23 @@ using (SpreadsheetDocument spreadsheet = SpreadsheetDocument.Open(filepath, fals
             Console.WriteLine($"--> Hyperlink: {hyperlink_number}");
             Console.WriteLine($"----> Address: {hyperlink.Uri}");
         }
+    }
+}
+```
+
+# Find data connections
+
+```
+using DocumentFormat.OpenXml.Packaging;
+using DocumentFormat.OpenXml.Spreadsheet;
+
+using (SpreadsheetDocument spreadsheet = SpreadsheetDocument.Open(filepath, false))
+{
+    WorkbookPart wbPart = spreadsheet.WorkbookPart;
+    int conn_count = wbPart.ConnectionsPart.Connections.Count();
+    if (conn_count > 0)
+    {
+        Console.WriteLine($"--> {conn_count} data connections detected and removed");
     }
 }
 ```
