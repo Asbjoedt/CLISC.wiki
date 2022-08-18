@@ -331,13 +331,15 @@ using (SpreadsheetDocument spreadsheet = SpreadsheetDocument.Open(filepath, fals
 using DocumentFormat.OpenXml.Packaging;
 using DocumentFormat.OpenXml.Spreadsheet;
 
+int conn_count = 0;
+
 using (SpreadsheetDocument spreadsheet = SpreadsheetDocument.Open(filepath, false))
 {
-    WorkbookPart wbPart = spreadsheet.WorkbookPart;
-    int conn_count = wbPart.ConnectionsPart.Connections.Count();
-    if (conn_count > 0)
+    ConnectionsPart conn = spreadsheet.WorkbookPart.ConnectionsPart;
+    if (conn != null)
     {
-        Console.WriteLine($"--> {conn_count} data connections detected and removed");
+        conn_count = conn.Connections.Count();
+        Console.WriteLine($"--> {conn_count} data connections detected");
     }
 }
 ```
