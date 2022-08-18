@@ -33,7 +33,7 @@ Compare original and converted spreadsheets to log differences.
 
 The program can convert, package and describe spreadsheets to meet a data quality level, that will enable you to open your spreadsheets many years from now.
 
-* Convert [any spreadsheet](https://github.com/Asbjoedt/CLISC/wiki/Spreadsheet-File-Formats) to both .xlsx Strict and .ods
+* Convert [any spreadsheet](https://github.com/Asbjoedt/CLISC/wiki/Spreadsheet-File-Formats) to both .xlsx (Strict conformance) and .ods
 * Package spreadsheets and metadata in a new archive directory
 * Output all conversions in subdirectories named n+1
 * Rename all conversions 1.xlsx and 1.ods
