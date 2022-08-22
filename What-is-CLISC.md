@@ -45,6 +45,7 @@ The program can convert, package and describe spreadsheets to meet a data qualit
 * Remove RealTimeData (RTD) functions but keep cell values
 * Remove printer settings (feature not working)
 * Alert if spreadsheet has embedded or external objects
+* Make first sheet the active sheet
 * Calculate file checksums
 * Zip the archive directory
 
