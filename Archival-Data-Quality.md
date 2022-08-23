@@ -22,6 +22,18 @@ However, other ways of deleting the sheets without using Excel might exist, and 
 
 Check for number of sheets (minimum one) and check for presense of cell value in any sheet in the spreadsheet (minimum one).
 
+## No password or write protection
+
+Spreadsheets may be password protected at file, workbook, sheet or cell levels. This protection may relate to both read and write or just write. Spreadsheet may be write protected without password at file property level.
+
+**Risk**
+
+Spreadsheet cannot be opened, if password is lost over time. Spreadsheet cannot be validated or archival data requirements be performed.
+
+**Solution**
+
+Alert user if spreadsheet cannot be read because of password protection. Spreadsheet should be manually unprotected.
+
 ## Data connections
 
 Spreadsheets may have data connections to external sources such as other spreadsheets, CSV or XML files or servers.
@@ -75,3 +87,19 @@ When opening an archived spreadsheet many years from now, the server connection 
 **Solution**
 
 Remove any RTD formula functions in cells in any sheet in a spreadsheet, but keep the actual cell values as the snapshot.
+
+## Printer settings
+
+Office Open XML spreadsheets may contain encrypted printer settings. Archived data should not contain any encrypted information. Embedded printer settings are not necessary for printing the spreadsheet.
+
+**Risk**
+
+The encrypted printer settings may be broken and criminals can get access to confidential printer addresses, which may compromise the network.
+
+**Solution**
+
+Remove printer settings from spreadsheet.
+
+# Validate file format
+
+The spreadsheet may be created by using frameworks or by manually changing the XML. This may result in errors related to how the XML are allowed to be created according to the official schema files. This guarantees any valid spreadsheet can be opened by a standard spreadsheet reader. Therefore, each spreadsheet must be validated against the file format schemas and if the spreadsheet has any errors, the errors must be corrected.
