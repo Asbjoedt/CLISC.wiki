@@ -6,8 +6,7 @@ Here follows a list of requirements, which CLISC checks for and performs actions
 
 # Archival requirements
 
-
-## Must have data
+## Must contain data
 
 Spreadsheets containing zero data have no value for later reuse and hence no value for archiving.
 
@@ -23,11 +22,38 @@ However, other ways of deleting the sheets without using Excel might exist, and 
 
 Check for number of sheets (minimum one) and check for presense of cell value in any sheet in the spreadsheet (minimum one).
 
-## Embedded objects
+## Data connections
+
+Spreadsheets may have data connections to external sources such as other spreadsheets, CSV or XML files or servers.
 
 **Risk**
 
+The data connections will allow for future updating of the affected cell values, which will compromise the snapshot of data, which is taken at the time of archiving. Documenting the existence of a data connection as metadata is not considered significant for the authentic preservation.
+
 **Solution**
+
+Remove any data connections from the spreadsheet.
+
+## Cell chains to other spreadsheets
+
+
+**Risk**
+
+
+**Solution**
+
+
+## Embedded objects
+
+Spreadsheets may contain other spreadsheets, Word documents, PowerPoint presentations, 3D objects or images and these objects may be in a format, which are not longterm sustainable. 
+
+**Risk**
+
+Embedded objects may be in formats, which an archive does not accept for longterm preservation.
+
+**Solution**
+
+Alert user of existence of embedded objects, so taht the user can manually extract the data from the spreadsheet and store the data separately.
 
 ## External Relationships
 
@@ -43,7 +69,7 @@ Data from the context of external relationships will be lost, if a spreadsheet i
 
 Remove any external relationships. In the case of linked cell values, keep the actual cell values as the snapshot. In the case of unembedded OLE objects, they should be handled manually and the object should ideally be archived separately and the relationship documented in metadata. Alternative solution is to embed the OLE object.
 
-### RTD functions
+## RTD functions
 > Microsoft Office Excel provides a worksheet function, RealTimeData (RTD). This function enables you to call a Component Object Model (COM) Automation server to retrieve data in real time.
 
 > The RTD function uses the following syntax
