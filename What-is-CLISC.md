@@ -1,6 +1,6 @@
 **Command Line Interface Spreadsheet Count Convert & Compare (& Archive)**
 
-A small Windows console application made in C#. It is a hobby project. The app might have use cases in digital archiving of spreadsheets.
+A small Windows console application made in C#. It is a hobby project. The app might have use cases in digital archiving of spreadsheets. For graphical user interface, see child repository [GUISC](https://github.com/Asbjoedt/GUISC).
 
 🏳️‍🌈 **General**
 
