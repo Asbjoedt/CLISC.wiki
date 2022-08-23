@@ -1,4 +1,4 @@
-**See article [Dependencies](https://github.com/Asbjoedt/CLISC/wiki/Dependencies) before you run the program.**
+**See article [Dependencies](https://github.com/Asbjoedt/CLISC/wiki/Dependencies) before you run the program. For graphical user interface, see child repository [GUISC](https://github.com/Asbjoedt/GUISC).**
 
 Download the executable version [here](https://github.com/Asbjoedt/CLISC/releases). There's no need to install. In your terminal change directory to the folder where CLISC.exe is. Then, to execute the program input:
 
