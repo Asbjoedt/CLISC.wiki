@@ -2,6 +2,8 @@
 
 Open Preservation Foundation's Archives Interest Group have collaborated on analyzing the significant properties of spreadsheets, which resulted in a final report published in 2021 and presented at the 2021 iPRES conference.
 
+The collaboration involved employees from the National Archives of the Netherlands, the Estonian National Archives, Preservica and the Danish National Archives.
+
 ## Spreadsheet Complexity Analyser
 
 Remco van Veenendaal from the National Archives of the Netherlands developed a tool called [Spreadsheet Complexity Analyser](https://github.com/RvanVeenendaal/Spreadsheet-Complexity-Analyser) to programmatically assess the complexity of a spreadsheet by reading the content such as macros, hyperlinks, number of used cells, number of fonts etc. These numbers are then set against defined thresholds to determine whether the spreadsheet is simple or complex.
@@ -12,7 +14,7 @@ The purpose of this was, as Remco mentions in the repository:
 
 ## Links
 
-* [Final report](https://zenodo.org/record/5468116#.YwS5V3ZByUk), 2022
+* [Final report](https://zenodo.org/record/5468116#.YwS5V3ZByUk), 2021
 * [Progress update paper](https://ipres2019.org/static/pdf/iPres2019_paper_48.pdf), 2019
 * [Spreadsheet Complexity Analyser](https://github.com/RvanVeenendaal/Spreadsheet-Complexity-Analyser)
 * [Open Preservation Foundation](https://openpreservation.org/)
