@@ -1,6 +1,8 @@
+# Conversion
+
 List of libraries and packages that can be used to convert and manipulate spreadsheet files programmatically.
 
-# For C#
+## For C#
 
 **Free**
 * [Closed XML](https://www.nuget.org/packages/ClosedXML)
@@ -16,10 +18,31 @@ List of libraries and packages that can be used to convert and manipulate spread
 * [Syncfusion](https://www.nuget.org/packages/Syncfusion.XlsIO.Net.Core)
 
 
-# For Java
+## For Java
 
 **Free**
 * [Apache POI](https://poi.apache.org/)
 
 **Paid**
 * [Aspose Cells](https://www.nuget.org/packages/Aspose.Cells)
+
+# Comparison
+
+List of software, that can be used to compare the contents of two different spreadsheets.
+
+**Paid**
+* [Microsoft Spreadsheet Compare](https://support.microsoft.com/en-us/office/overview-of-spreadsheet-compare-13fafa61-62aa-451b-8674-242ce5f2c986)
+* [Beyond Compare 4](https://www.scootersoftware.com/index.php)
+
+# Readers
+
+List of spreadsheet readers.
+
+**Paid**
+* [Microsoft Excel](https://www.microsoft.com/en-us/microsoft-365/excel)
+
+**Free**
+* [LibreOfffice](https://www.libreoffice.org/)
+* [Apache OpenOffice](https://www.openoffice.org/)
+* [ONLYOFFICE](https://www.onlyoffice.com/)
+* [WPS Office](https://www.wps.com/pricing/)
