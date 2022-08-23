@@ -36,21 +36,22 @@ List of software, that can be used to compare the contents of two different spre
 * [Diffchecker](https://www.diffchecker.com/desktop/)
 
 **Free**
-* [XL Comparator](https://www.xlcomparator.net/)
+* [XL Comparator](https://www.xlcomparator.net/), online only
 
 # Readers
 
 List of spreadsheet readers.
 
 **Paid**
-* [Microsoft Excel](https://www.microsoft.com/en-us/microsoft-365/excel)
+* [Microsoft Excel](https://www.microsoft.com/en-us/microsoft-365/excel), write and read
 
 **Free**
-* [LibreOfffice Calc](https://www.libreoffice.org/)
-* [Apache OpenOffice Calc](https://www.openoffice.org/)
-* [ONLYOFFICE Spreadsheet Editor](https://www.onlyoffice.com/)
-* [WPS Office Spreadsheet](https://www.wps.com/pricing/)
-* [Google Sheets](https://www.google.com/sheets/about/)
-* [Apple Numbers](https://www.apple.com/numbers/)
-* [Calligra Sheets](https://calligra.org/)
-* [Gnumeric](http://www.gnumeric.org/)
+* [LibreOfffice Calc](https://www.libreoffice.org/), write and read
+* [Apache OpenOffice Calc](https://www.openoffice.org/), write and read
+* [ONLYOFFICE Spreadsheet Editor](https://www.onlyoffice.com/), write and read
+* [WPS Office Spreadsheet](https://www.wps.com/pricing/), write and read
+* [Google Sheets](https://www.google.com/sheets/about/), write and read
+* [Apple Numbers](https://www.apple.com/numbers/), write and read
+* [Calligra Sheets](https://calligra.org/), write and read
+* [Gnumeric](http://www.gnumeric.org/), write and read
+* [Aspose Excel Viewer](https://products.aspose.app/cells/viewer), read only, online only
