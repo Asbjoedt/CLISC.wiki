@@ -6,7 +6,7 @@
 | Compare | Identical to Convert |  |
 | Archive  | Identical to Convert  | .xlsx (Strict), .ods |
 
-## CLISC unaccepted convert file formats
+# CLISC unaccepted convert file formats
 * .xla and .xlam are Microsoft Excel Add-in files and cannot contain worksheet cell information. Therefore, they are excluded from conversion but will be copied to the new archive directory, if archiving is selected.
 * .gsheet is only a hyperlink to the file in cloud Google Sheets and cannot be processed. Instead, you receive an alert to manually handle the identified spreadsheet. They will not be copied, if archiving is selected.
 * .numbers is a file format used in the Apple Numbers spreadsheet application, which is an app specific for the macOS and iOS operating systems. I have no experience with or care for the Apple ecosystem. I won't spend time on finding a solution at the moment. They will not be copied, if archiving is selected.
