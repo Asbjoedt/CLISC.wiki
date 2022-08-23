@@ -34,15 +34,6 @@ The data connections will allow for future updating of the affected cell values,
 
 Remove any data connections from the spreadsheet.
 
-## Cell chains to other spreadsheets
-
-
-**Risk**
-
-
-**Solution**
-
-
 ## Embedded objects
 
 Spreadsheets may contain other spreadsheets, Word documents, PowerPoint presentations, 3D objects or images and these objects may be in a format, which are not longterm sustainable. 
