@@ -33,6 +33,10 @@ List of software, that can be used to compare the contents of two different spre
 **Paid**
 * [Microsoft Spreadsheet Compare](https://support.microsoft.com/en-us/office/overview-of-spreadsheet-compare-13fafa61-62aa-451b-8674-242ce5f2c986)
 * [Beyond Compare 4](https://www.scootersoftware.com/index.php)
+* [Diffchecker](https://www.diffchecker.com/desktop/)
+
+**Free**
+* [XL Comparator](https://www.xlcomparator.net/)
 
 # Readers
 
@@ -48,3 +52,5 @@ List of spreadsheet readers.
 * [WPS Office](https://www.wps.com/pricing/)
 * [Google Sheets](https://www.google.com/sheets/about/)
 * [Apple Numbers](https://www.apple.com/numbers/)
+* [Calligra](https://calligra.org/)
+* [Gnumeric](http://www.gnumeric.org/)
