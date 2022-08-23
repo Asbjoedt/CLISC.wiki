@@ -46,11 +46,11 @@ List of spreadsheet readers.
 * [Microsoft Excel](https://www.microsoft.com/en-us/microsoft-365/excel)
 
 **Free**
-* [LibreOfffice](https://www.libreoffice.org/)
-* [Apache OpenOffice](https://www.openoffice.org/)
-* [ONLYOFFICE](https://www.onlyoffice.com/)
-* [WPS Office](https://www.wps.com/pricing/)
+* [LibreOfffice Calc](https://www.libreoffice.org/)
+* [Apache OpenOffice Calc](https://www.openoffice.org/)
+* [ONLYOFFICE Spreadsheet Editor](https://www.onlyoffice.com/)
+* [WPS Office Spreadsheet](https://www.wps.com/pricing/)
 * [Google Sheets](https://www.google.com/sheets/about/)
 * [Apple Numbers](https://www.apple.com/numbers/)
-* [Calligra](https://calligra.org/)
+* [Calligra Sheets](https://calligra.org/)
 * [Gnumeric](http://www.gnumeric.org/)
