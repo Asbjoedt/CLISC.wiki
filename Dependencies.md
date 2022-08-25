@@ -4,7 +4,7 @@ CLISC uses the following packages and software to work with all functions.
 
 Beyond Compare 4 is used in the comparison method to compare the content of two spreadsheets with each other in order to determine differences.
 
-You need to install the program in its default location, if you want to use the comparison method. You need to purchase a license.
+You need to install the program in its default location or register "BeyondCompare" as a new environment variable, if you want to use the comparison method. You need to purchase a license after the 30 day trial.
 
 [CommandLineParser](https://github.com/commandlineparser/commandline), MIT License, Copyright (c) 2005 - 2015 Giacomo Stelluti Scala & Contributor
 
@@ -22,7 +22,7 @@ You need to install program in its default directory. You need to purchase a lic
 
 LibreOffice is used in conversion to and from file formats .fods, .ods, .ots and .xlsb.
 
-You need to install the program in its default location, if you want to convert the above file formats or you want to use the archive methods. The program is free software.
+You need to install the program in its default location or register "LibreOffice" as a new environment variable, if you want to use the comparison method, if you want to convert the above file formats or you want to use the archive methods. The program is free software.
 
 [Open XML SDK](https://github.com/OfficeDev/Open-XML-SDK), MIT License, Copyright (c) Microsoft Corporation
 
