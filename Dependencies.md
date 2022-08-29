@@ -14,13 +14,13 @@ The package is integrated in the CLISC executable and free to use.
 
 [Microsoft Excel](https://www.microsoft.com/en-us/microsoft-365/excel), Copyright (c) Microsoft Corporation
 
-Microsoft Excel is used in the archiving method, which converts .xlsx conformance from Transitional to Strict.
+Microsoft Excel is used in converting legacy Excel file formats and in the archiving method, which converts .xlsx conformance from Transitional to Strict.
 
 You need to install program in its default directory. You need to purchase a license.
 
 [LibreOffice](https://www.libreoffice.org/), Mozilla Public License v2.0
 
-LibreOffice is used in conversion to and from file formats .fods, .ods, .ots and .xlsb.
+LibreOffice is used in conversion to and from OpenDocument spreadsheet file formats.
 
 You need to install the program in its default location or register "LibreOffice" as a new environment variable, if you want to use the comparison method, if you want to convert the above file formats or you want to use the archive methods. The program is free software.
 
