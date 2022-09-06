@@ -38,6 +38,7 @@ http://purl.oclc.org/ooxml/officeDocument/relationships/sharedStrings
 http://purl.oclc.org/ooxml/officeDocument/relationships/externalLink
 http://purl.oclc.org/ooxml/officeDocument/relationships/officeDocument
 http://purl.oclc.org/ooxml/officeDocument/relationships/externalLinkPath
+http://purl.oclc.org/ooxml/officeDocument/relationships/oleObject
 http://purl.oclc.org/ooxml/drawingml/spreadsheetDrawing
 http://purl.oclc.org/ooxml/drawingml/main
 urn:schemas-microsoft-com:vml
