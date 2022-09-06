@@ -52,7 +52,7 @@ using (SpreadsheetDocument spreadsheet = SpreadsheetDocument.Open(filepath, fals
 }
 ```
 
-# Find conformance
+# Find conformance class
 
 The OOXML standard specifies, that strict conformance must be specified in a conformance class, but if the spreadsheet has Transitional conformance it may be specified in the same class, but the conformance class may be left out alltogether and if so, then the spreadsheet defaults to Transitional conformance. Therefore, we have no sure way of determining Transitional conformance. It may only be determined through logic.
 
@@ -94,7 +94,9 @@ using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
 }
 ```
 
-# Change conformance
+# Change conformance class
+
+Change conformance class from Transitional to Strict.
 
 ```
 using DocumentFormat.OpenXml.Packaging;
