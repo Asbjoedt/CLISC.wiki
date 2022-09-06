@@ -22,13 +22,25 @@ If you are interested in converting from [Strict to Transitional](https://github
 
 **Namespaces**
 
-Strict namespace
+Strict namespaces (incomplete list)
 ```
 http://purl.oclc.org/ooxml/spreadsheetml/main
-```
-Transitional namespace
-```
-http://schemas.openxmlformats.org/spreadsheetml/2006/main
+http://purl.oclc.org/ooxml/officeDocument/relationships
+http://purl.oclc.org/ooxml/officeDocument/extendedProperties
+http://purl.oclc.org/ooxml/officeDocument/docPropsVTypes
+http://purl.org/dc/elements/1.1/
+http://purl.org/dc/terms/
+http://purl.org/dc/dcmitype/
+http://purl.oclc.org/ooxml/officeDocument/relationships/styles
+http://purl.oclc.org/ooxml/officeDocument/relationships/theme
+http://purl.oclc.org/ooxml/officeDocument/relationships/worksheet
+http://purl.oclc.org/ooxml/officeDocument/relationships/sharedStrings
+http://purl.oclc.org/ooxml/officeDocument/relationships/externalLink
+http://purl.oclc.org/ooxml/officeDocument/relationships/officeDocument
+http://purl.oclc.org/ooxml/officeDocument/relationships/externalLinkPath
+http://purl.oclc.org/ooxml/drawingml/spreadsheetDrawing
+http://purl.oclc.org/ooxml/drawingml/main
+urn:schemas-microsoft-com:vml
 ```
 
 **Page 1575, conformance class**
