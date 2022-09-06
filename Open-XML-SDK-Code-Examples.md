@@ -93,9 +93,26 @@ using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
     }
 }
 ```
+
+# Change conformance
+
+```
+using DocumentFormat.OpenXml.Packaging;
+using DocumentFormat.OpenXml.Spreadsheet;
+
+using (var spreadsheet = SpreadsheetDocument.Open(input_filepath, true))
+{
+    Workbook workbook = spreadsheet.WorkbookPart.Workbook;
+    if (workbook.Conformance == null || workbook.Conformance != "strict")
+    {
+        workbook.Conformance.Value = ConformanceClass.Enumstrict;
+    }
+}
+```
+
 # Find namespaces
 
-Woorkbook
+**Workbook**
 
 ```
 using DocumentFormat.OpenXml.Packaging;
@@ -111,7 +128,7 @@ using (var spreadsheet = SpreadsheetDocument.Open(filepath, false))
 }
 ```
 
-Worksheets
+**Worksheets**
 
 ```
 using DocumentFormat.OpenXml.Packaging;
