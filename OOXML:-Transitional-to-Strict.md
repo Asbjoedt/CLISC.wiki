@@ -28,9 +28,6 @@ http://purl.oclc.org/ooxml/spreadsheetml/main
 http://purl.oclc.org/ooxml/officeDocument/relationships
 http://purl.oclc.org/ooxml/officeDocument/extendedProperties
 http://purl.oclc.org/ooxml/officeDocument/docPropsVTypes
-http://purl.org/dc/elements/1.1/
-http://purl.org/dc/terms/
-http://purl.org/dc/dcmitype/
 http://purl.oclc.org/ooxml/officeDocument/relationships/styles
 http://purl.oclc.org/ooxml/officeDocument/relationships/theme
 http://purl.oclc.org/ooxml/officeDocument/relationships/worksheet
