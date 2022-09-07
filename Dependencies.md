@@ -28,7 +28,7 @@ You need to install program in its default directory. You need to purchase a lic
 
 ODF Validator is used in validating .ods file format in the archiving method.
 
-You need to install the program in "C:\Program Files\ODF Validator" and name program "odfvalidator-0.10.0-jar-with-dependencies.jar" or register "ODFValidator" as a new environment variable. The program is free to use.
+You need to install the program in "C:\Program Files\ODF Validator" and name program "odfvalidator-0.10.0-jar-with-dependencies.jar" or register "ODFValidator" as a new environment variable. ODF Validator needs latest version of Java Development Kit installed. The program is free to use.
 
 [Open XML SDK](https://github.com/OfficeDev/Open-XML-SDK), MIT License, Copyright (c) Microsoft Corporation
 
