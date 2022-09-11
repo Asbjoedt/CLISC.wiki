@@ -5,4 +5,4 @@ It is possible to bulk convert spreadsheets to .xlsx Strict conformance by using
 Workbook.SaveAs filename:=new_filepath, FileFormat:=61
 ```
 
-[Download spreadsheet with macro](https://github.com/Asbjoedt/CLISC/blob/master/Docs/To_Strict.xlsm) to bulk convert to .xlsx Strict.
+[Download spreadsheet with macro](https://github.com/Asbjoedt/CLISC/blob/master/Docs/To_Strict.xlsm) to bulk convert spreadsheets to .xlsx Strict.
