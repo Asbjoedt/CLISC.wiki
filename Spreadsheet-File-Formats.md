@@ -23,6 +23,8 @@ If you don't agree with the above assessments, [create an issue](https://github.
 * --> .xlsb | Office Open XML Binary Spreadsheet | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1387) | [Wikidata](https://www.wikidata.org/wiki/Q66759528)
 * --> .xlsm | Office Open XML Macro-Enabled Spreadsheet | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1232) | [Wikidata](https://www.wikidata.org/wiki/Q16683501)
 * --> .xlsx | Office Open XML Spreadsheet (Transitional and Strict conformance) | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=940) | [Wikidata](https://www.wikidata.org/wiki/Q26207712)
+* ----> .xlsx | Office Open XML Spreadsheet (Transitional conformance) | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=940) | [Wikidata](https://www.wikidata.org/wiki/Q26207808)
+* ----> .xlsx | Office Open XML Spreadsheet (Strict conformance) | [PUID](https://www.nationalarchives.gov.uk/PRONOM/) | [Wikidata](https://www.wikidata.org/wiki/Q112596194)
 * --> .xltm | Office Open XML Macro-Enabled Spreadsheet Template | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1426) | [Wikidata](https://www.wikidata.org/wiki/Q60342641)
 * --> .xltx | Office Open XML Spreadsheet Template | [PUID](https://www.nationalarchives.gov.uk/PRONOM/Format/proFormatSearch.aspx?status=detailReport&id=1390) | [Wikidata](https://www.wikidata.org/wiki/Q66759537)
 * **OpenDocument file formats:** .fods, .ods, .ots
