@@ -100,6 +100,18 @@ The encrypted printer settings may be broken and criminals can get access to con
 
 Remove printer settings from spreadsheet.
 
+## Absolute path
+
+Office Open XML spreadsheets may contain absolute path to local directory saved in _workbook.xml_.
+
+**Risk**
+
+The local directory path may contain private folder names.
+
+**Solution**
+
+Remove absolute path from _workbook.xml_.
+
 # Validate file format
 
 The spreadsheet may be created by using frameworks or by manually changing the XML. This may result in errors related to how the XML are allowed to be created according to the official schema files. This guarantees any valid spreadsheet can be opened by a standard spreadsheet reader. Therefore, each spreadsheet must be validated against the file format schemas and if the spreadsheet has any errors, the errors must be corrected.
