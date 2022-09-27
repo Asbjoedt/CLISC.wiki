@@ -10,9 +10,12 @@
 * **Date**, serialized in XML as "d"
 * **Error**, serialized in XML as "e"
 * **InlineString**, serialized in XML as "InlineStr"
+  - Type used if string should not be stored in the SharedStringTable
 * **Number**, serialized in XML as "n"
 * **SharedString**, serialized in XML as "s"
+  - A deduplicated string value that can be used by multiple cells
 * **String**, serialized in XML as "str"
+  - Type used when cell contains formula
 
 # Standards
 * [ISO/IEC 29500-1:2016 - Part 1: Fundamentals and Markup Language Reference](https://www.iso.org/standard/71691.html)
