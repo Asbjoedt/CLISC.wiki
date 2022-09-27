@@ -17,6 +17,9 @@
 * **String**, serialized in XML as "str"
   - Type used when cell contains formula
 
+# Encoding
+Conformant OOXML spreadsheets must be encoded in UTF-8 or UTF-16.
+
 # Standards
 * [ISO/IEC 29500-1:2016 - Part 1: Fundamentals and Markup Language Reference](https://www.iso.org/standard/71691.html)
 * [ISO/IEC 29500-2:2021 - Part 2: Open packaging conventions](https://www.iso.org/standard/77818.html)
