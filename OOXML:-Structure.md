@@ -5,9 +5,45 @@
 **Source**
 * [Getting started with OpenXML](https://www.todaysoftmag.com/article/848/getting-started-with-openxml)
 
+# Content types
+* Calculation chain
+* Chartsheet
+* Comments
+* Connections
+* Custom property
+* Customer XML mappings
+* Dialogsheet
+* Drawings
+* External workbook references
+* Metadata
+* Pivot table
+* Pivot table cache definition
+* Pivot table cache records
+* Query table
+* Shared string table
+* Shared workbook revision log
+* Shared workbook user data
+* Single cell table definition
+* Styles
+* Table definition
+* Volatile dependencies
+* Workbook
+* Worksheet
+
+**Content types shared by OOXML standard**
+* Embedded package
+* Extended file properties
+* File properties
+* Image
+* Theme
+
+**Source**
+* [Anatomy of spreadsheetML file](http://officeopenxml.com/anatomyofOOXML-xlsx.php)
+
 # Data types
 * **Boolean**, serialized in XML as "b"
 * **Date**, serialized in XML as "d"
+  - The date is stored as a value in the ISO 8601 format.
 * **Error**, serialized in XML as "e"
 * **InlineString**, serialized in XML as "InlineStr"
   - Type used if string should not be stored in the SharedStringTable
