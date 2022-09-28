@@ -40,7 +40,7 @@
 * [Anatomy of spreadsheetML file](http://officeopenxml.com/anatomyofOOXML-xlsx.php)
 
 # Relationships
-All parts in a spreadsheet must be referenced in XML by ```.rels``` files. In these files, the ```<Relationship>``` element defines any relationship through the attributes ```Id```, ```Type```, ```Target``` and ```TargetMode```. The relationships may be applied explicitly or implicitly in the spreadsheet.
+All parts in a spreadsheet must be referenced in XML by ```.rels``` files. In these files, the ```<Relationships>``` element defines any ```<relationship>``` through the attributes ```Id```, ```Type```, ```Target``` and ```TargetMode```. The relationships may be applied explicitly or implicitly in the spreadsheet.
 
 **Source**
 * [Anatomy of spreadsheetML file](http://officeopenxml.com/anatomyofOOXML-xlsx.php)
