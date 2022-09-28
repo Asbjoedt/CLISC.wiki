@@ -1,11 +1,10 @@
 # Structure of an OOXML spreadsheet
-
 ![https://www.todaysoftmag.com/article/848/getting-started-with-openxml](http://www.todaysoftmag.ro/tsm/images/articles/tsm22/a32.png)
 
 **Source**
 * [Getting started with OpenXML](https://www.todaysoftmag.com/article/848/getting-started-with-openxml)
 
-# Content types
+# Parts
 * Calculation chain
 * Chartsheet
 * Comments
@@ -30,12 +29,18 @@
 * Workbook
 * Worksheet
 
-**Content types shared by OOXML standard**
+**Parts shared by OOXML standard**
 * Embedded package
 * Extended file properties
 * File properties
 * Image
 * Theme
+
+**Source**
+* [Anatomy of spreadsheetML file](http://officeopenxml.com/anatomyofOOXML-xlsx.php)
+
+# Relationships
+All parts in a spreadsheet must be referenced in XML by ```.rels``` files. In these files, the ```<Relationship>``` element defines any relationship through the attributes ```Id```, ```Type```, ```Target``` and ```TargetMode```. The relationships may be applied explicitly or implicitly in the spreadsheet.
 
 **Source**
 * [Anatomy of spreadsheetML file](http://officeopenxml.com/anatomyofOOXML-xlsx.php)
