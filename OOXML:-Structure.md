@@ -42,8 +42,10 @@
 # Relationships
 All parts in a spreadsheet must be referenced in XML by ```.rels``` files. In these files, the ```<Relationships>``` element defines any ```<relationship>``` through the attributes ```Id```, ```Type```, ```Target``` and ```TargetMode```. The relationships may be applied explicitly or implicitly in the spreadsheet.
 
+![ISO 29500 Part 1 page 24](https://github.com/Asbjoedt/CLISC/blob/master/Docs/OOXML-relationships.png?raw=true)
+
 **Source**
-* [Anatomy of spreadsheetML file](http://officeopenxml.com/anatomyofOOXML-xlsx.php)
+* [ISO/IEC 29500-1:2016 - Part 1: Fundamentals and Markup Language Reference](https://www.iso.org/standard/71691.html)
 
 # Data types
 * **Boolean**, serialized in XML as "b"
