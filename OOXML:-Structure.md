@@ -50,7 +50,7 @@ All parts in a spreadsheet must be referenced in XML by ```.rels``` files. In th
 # Data types
 * **Boolean**, serialized in XML as "b"
 * **Date**, serialized in XML as "d"
-  - The date is stored as a value in the ISO 8601 format.
+  - Date is stored as a value in the ISO 8601 format, either DateTime or DateTimeOffset.
 * **Error**, serialized in XML as "e"
 * **InlineString**, serialized in XML as "InlineStr"
   - Type used if string should not be stored in the SharedStringTable
