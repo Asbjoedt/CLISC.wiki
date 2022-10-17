@@ -37,7 +37,7 @@ Compare original and converted spreadsheets to log differences.
 🗄️ **Archive**
 
 The program can convert, package and describe spreadsheets to meet a data quality level, that will enable you to open your spreadsheets many years from now. 
-* Convert any spreadsheet[^1] to both .xlsx (Strict conformance) and .ods
+* Convert [any spreadsheet](https://github.com/Asbjoedt/CLISC/wiki/Spreadsheet-File-Formats) to both .xlsx (Strict conformance) and .ods
 * Package spreadsheets and metadata in a new archive directory
 * Output all conversions in subdirectories named n+1
 * Rename all conversions 1.xlsx and 1.ods
@@ -48,9 +48,11 @@ The program can convert, package and describe spreadsheets to meet a data qualit
 * Remove data connections but keep cell values
 * Remove RealTimeData (RTD) functions but keep cell values
 * Remove printer settings
-* Remove external and embedded objects
+* Remove external objects
 * Remove absolute path to local directory (not working)
-* Make first sheet the active sheet
+* Remove file property information but document in .txt sidecar file
+* Make first sheet active
+* Alert if embedded objects detected
 * Alert if hyperlinks detected
 * Calculate file checksums
 * Zip the archive directory
