@@ -56,7 +56,7 @@ Embedded objects may be in formats, which an archive does not accept for longter
 
 **Solution**
 
-Alert user of existence of embedded objects, so taht the user can manually extract the data from the spreadsheet and store the data separately.
+Alert user of existence of embedded objects, so that the user can manually extract the data from the spreadsheet and store the data separately.
 
 ## External Relationships
 
@@ -111,6 +111,15 @@ The local directory path may contain private folder names.
 **Solution**
 
 Remove absolute path from _workbook.xml_.
+
+## VBA projects
+Spreadsheets may contain Visual Basic for Application code and macros, which makes it possible to run code that changes the content of the spreadsheet or the data stored on the user's computer.
+
+**Risk**
+VBA projects (macros) can have executable code that may cause harm to the user's computer or change the data in the spreadsheet in ways that can break the snapshot of data.
+
+**Solution**
+Convert any spreadsheets saved as .xlsm and .xltx to .xlsx, and thereby removing any VBA projects (macros). For OpenDocument Spreadsheets, it will be necesssary to check each spreadsheet for macros and remove any occurence.
 
 # Validate file format
 
