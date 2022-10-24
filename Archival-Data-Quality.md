@@ -1,10 +1,13 @@
 # Introduction
-
 Archiving preserves data for prosterity. The goal of archiving documents is to take a snapshot of the data as they were at the time of archiving. Then, the documents may at a later time be made accessible to a user, either the original data producer, a researcher or anyone interested, who have legitimate access rights to the documents. Ideally, the document should be as similar as possible to the original document, they were copied from, both in content and structure, but technical changes may be performed by the archive in order to ensure persistent accessibility to the document throughout changing technological landscapes. This may result in data loss, but if so it must be reduced to the minimum and it must be documented.
 
-Here follows a list of requirements, which CLISC checks for and performs actions to the archived spreadsheet in order to make sure the spreadsheet meets the necessary data quality level for long-term storage. If archiving is not selected when using CLISC, the list of requirements will not be followed.
+Documents created as spreadsheets have specific properties and use cases. To ensure the minimum loss of data and a maximum data quality for future reuse, it is necessary to analyze [the significant properties of spreadsheets](https://github.com/Asbjoedt/CLISC/wiki/Significant-Properties-of-Spreadsheets), and from this, compile a list of requirements that determines the archival standard for preservation of spreadsheets. The list of requirements must be validated against each spreadsheet, which an archive ingests. This section describes the validation needs and archival requirements, as used by CLISC.
+
+# Validate file format
+A spreadsheet may be created or changed using software frameworks or by manually editing the XML. This may result in errors related to how the XML are formally allowed to be constructed according to the official schema files. The schema files guarantee any valid spreadsheet can be opened by a standard spreadsheet reader. Therefore, each spreadsheet must be validated against the file format schemas and if the spreadsheet has any errors, the errors must be corrected.
 
 # Archival requirements
+Here follows a list of requirements, which CLISC checks for and performs actions to the archived spreadsheet in order to make sure the spreadsheet meets the necessary data quality level for long-term storage. If archiving is not selected when using CLISC, the list of requirements will not be followed.
 
 ## Must contain data
 
@@ -127,7 +130,3 @@ Convert any spreadsheets saved as .xlsm and .xltx to .xlsx, and thereby removing
 * **Hyperlinks**: It is not necessary to remove any hyperlinks or convert any hyperlinks to URLs found in [Internet Archive's Wayback Machine](https://archive.org/web/), however CLISC informs the user whenever a hyperlink is detected.
 * **File property information**: Information such as author, title, keywords, last modified by, superior etc., which is found in the spreadsheet's file property information, may be misleading if the spreadsheet has been reused as a template or extensively overwritten over time by multiple people. It may therefore be relevant to remove this information from the spreadsheet, and the information may be saved to a metadata file, if the archivist may have concerns regarding the documentation of authenticity, or the information may simply be left in place and any future use could involve a guideline on what to be aware of when reusing an archived spreadsheet. Which approach is the most appropriate should be evaluated.
 * **Embedded objects**: Alternative approaches to the manual conversion of embedded objects could be to leave them in place, remove them or create code, which may automatically convert the embedded objects to static renderings in accepted file formats. Which approach is the most appropriate should be evaluated.
-
-# Validate file format
-
-A spreadsheet may be created or changed using software frameworks or by manually editing the XML. This may result in errors related to how the XML are formally allowed to be constructed according to the official schema files. The schema files guarantee any valid spreadsheet can be opened by a standard spreadsheet reader. Therefore, each spreadsheet must be validated against the file format schemas and if the spreadsheet has any errors, the errors must be corrected.
