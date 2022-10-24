@@ -3,7 +3,7 @@ Archiving preserves data for prosterity. The goal of archiving documents is to t
 
 Documents created as spreadsheets have specific properties and use cases. To ensure the minimum loss of data and a maximum data quality for future reuse, it is necessary to analyze [the significant properties of spreadsheets](https://github.com/Asbjoedt/CLISC/wiki/Significant-Properties-of-Spreadsheets), and from this, compile a list of requirements that determines the archival standard for preservation of spreadsheets. The list of requirements must be validated against each spreadsheet, which an archive ingests. This section describes the validation needs and archival requirements, as used by CLISC.
 
-# Validation of XML
+# Validation of standard
 A spreadsheet may be created or changed using software frameworks or by manually editing the XML. This may result in errors related to how the XML are formally allowed to be constructed according to the official schema files. The schema files guarantee any valid spreadsheet can be opened by a standard spreadsheet reader. Therefore, each spreadsheet must be validated against the file format schemas and if the spreadsheet has any errors, the errors must be corrected.
 
 # Archival requirements
