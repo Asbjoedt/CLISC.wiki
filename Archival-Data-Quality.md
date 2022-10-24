@@ -112,15 +112,22 @@ The local directory path may contain private folder names.
 
 Remove absolute path from _workbook.xml_.
 
-## VBA projects
+## VBA projects and macros
 Spreadsheets may contain Visual Basic for Application code and macros, which makes it possible to run code that changes the content of the spreadsheet or the data stored on the user's computer.
 
 **Risk**
+
 VBA projects (macros) can have executable code that may cause harm to the user's computer or change the data in the spreadsheet in ways that can break the snapshot of data.
 
 **Solution**
+
 Convert any spreadsheets saved as .xlsm and .xltx to .xlsx, and thereby removing any VBA projects (macros). For OpenDocument Spreadsheets, it will be necesssary to check each spreadsheet for macros and remove any occurence.
+
+# Archival requirements under consideration
+* **Hyperlinks**: It is not necessary to remove any hyperlinks or convert any hyperlinks to URLs found in [Internet Archive's Wayback Machine](https://archive.org/web/), however CLISC informs the user whenever a hyperlink is detected.
+* **File property information**: Information such as author, title, keywords, last modified by, superior etc., which is found in the spreadsheet's file property information, may be misleading if the spreadsheet has been reused as a template or extensively overwritten over time by multiple people. It may therefore be relevant to remove this information from the spreadsheet, and the information may be saved to a metadata file, if the archivist may have concerns regarding the documentation of authenticity, or the information may simply be left in place and any future use could involve a guideline on what to be aware of when reusing an archived spreadsheet. Which approach is the most appropriate should be evaluated.
+* **Embedded objects**: Alternative approaches to the manual conversion of embedded objects could be to leave them in place, remove them or create code, which may automatically convert the embedded objects to static renderings in accepted file formats. Which approach is the most appropriate should be evaluated.
 
 # Validate file format
 
-The spreadsheet may be created by using frameworks or by manually changing the XML. This may result in errors related to how the XML are allowed to be created according to the official schema files. This guarantees any valid spreadsheet can be opened by a standard spreadsheet reader. Therefore, each spreadsheet must be validated against the file format schemas and if the spreadsheet has any errors, the errors must be corrected.
+A spreadsheet may be created or changed using software frameworks or by manually editing the XML. This may result in errors related to how the XML are formally allowed to be constructed according to the official schema files. The schema files guarantee any valid spreadsheet can be opened by a standard spreadsheet reader. Therefore, each spreadsheet must be validated against the file format schemas and if the spreadsheet has any errors, the errors must be corrected.
