@@ -129,6 +129,15 @@ VBA projects (macros) can have executable code that may cause harm to the user's
 Convert any spreadsheets saved as .xlsm and .xltx to .xlsx, and thereby removing any VBA projects (macros). For OpenDocument Spreadsheets, it will be necesssary to check each spreadsheet for macros and remove any occurence.
 
 # Archival requirements under consideration
-* **Hyperlinks**: It is not necessary to remove any hyperlinks or convert any hyperlinks to URLs found in [Internet Archive's Wayback Machine](https://archive.org/web/), however CLISC informs the user whenever a hyperlink is detected.
-* **File property information**: Information such as author, title, keywords, last modified by, superior etc., which is found in the spreadsheet's file property information, may be misleading if the spreadsheet has been reused as a template or extensively overwritten over time by multiple people. It may therefore be relevant to remove this information from the spreadsheet, and the information may be saved to a metadata file, if the archivist may have concerns regarding the documentation of authenticity, or the information may simply be left in place and any future use could involve a guideline on what to be aware of when reusing an archived spreadsheet. Which approach is the most appropriate should be evaluated.
-* **Embedded objects**: Alternative approaches to the manual conversion of embedded objects could be to leave them in place, remove them or create code, which may automatically convert the embedded objects to static renderings in accepted file formats. Which approach is the most appropriate should be evaluated.
+
+## Hyperlinks
+
+It is not considered necessary to remove any hyperlinks, inform the user or automatically convert any hyperlinks to corresponding URLs found in [Internet Archive's Wayback Machine](https://archive.org/web/), however hyperlinks do constitute an external link to data or metadata, which may be lost over time, if the referenced source is no longer available. It may be possible to reestablish this link, if it is preserved in the Wayback Machine or other internet archives or the data loss may be considered within acceptable ranges in consideration of the amount of work, it may require to preserve the linked data alongside the spreadsheet. Guiding any future user to search for any hyperlinks in public internet archives, is deemed an acceptable approach to solve this issue.
+
+## File property information
+
+Information such as author, title, keywords, last modified by, superior etc., which is found in the spreadsheet's file property information, may be misleading if the spreadsheet has been reused as a template or extensively overwritten over time by multiple people. It may therefore be relevant to remove this information from the spreadsheet, and the information may be saved to a metadata file, if the archivist may have concerns regarding the documentation of authenticity, or the information may simply be left in place and any future use could involve supplying a guideline on what to be aware of when reusing an archived spreadsheet. Which approach is the most appropriate should be evaluated.
+
+## Embedded objects
+
+Alternative approaches to the manual conversion of embedded objects could be to leave them in place, remove them or create code, which may automatically convert the embedded objects to static renderings in accepted file formats. Which approach is the most appropriate should be evaluated.
