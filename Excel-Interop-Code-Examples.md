@@ -16,13 +16,20 @@ Excel.Workbook wb = app.Workbooks.Open(input_filepath, Password: "'", WriteResPa
 wb.Save(); // Save workbook
 wb.Close(); // Close workbook
 app.Quit(); // Quit Excel application
+
+// If run on Windows release Excel from task manager
+if (RuntimeInformation.IsOSPlatform(OSPlatform.Windows))
+{
+    Marshal.ReleaseComObject(wb); // Delete workbook task in task manager
+    Marshal.ReleaseComObject(app); // Delete Excel task in task manager
+}
 ```
 
 # Find if spreadsheet has sheets
 
 ```
 int count = wb.Worksheets.Count;
-if (count = 0)
+if (count == 0)
 {
     Console.WriteLine("--> Spreadsheet has no sheets");
 }
@@ -74,9 +81,9 @@ if (count_conn > 0)
 }
 ```
 
-# Find and replace external cell chains with their cell values
+# Find and replace external cell references with cell values
 
-This code finds and replaces the formula of cells with chains with the values. It does not remove the registry of the external chain, which causes an error when converting the file to .ods.
+This code finds and replaces the cell reference formula with the cell values. It does not remove the registry of the external cell reference, which causes an error when converting the file to .ods.
 
 ```
 foreach (Excel.Worksheet sheet in wb.Sheets)
@@ -119,10 +126,6 @@ if (links != null)
 # Remove information from file property details
 
 ```
-if (wb.Author != "" || wb.Title != "" || wb.Subject != "" || wb.Keywords != "" || wb.Comments != "")
-{
-    Console.WriteLine("--> Removed file property details");
-}
 wb.Author = ""; // Remove author information
 wb.Title = ""; // Remove title information
 wb.Subject = ""; // Remove subject information
