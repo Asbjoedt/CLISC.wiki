@@ -2,7 +2,7 @@
 
 List of libraries and packages that can be used to convert and manipulate spreadsheet files programmatically.
 
-## For C#
+## C#
 
 **Free**
 * [Closed XML](https://www.nuget.org/packages/ClosedXML)
@@ -17,8 +17,7 @@ List of libraries and packages that can be used to convert and manipulate spread
 * [Spire.XLS](https://www.nuget.org/packages/Spire.XLS)
 * [Syncfusion](https://www.nuget.org/packages/Syncfusion.XlsIO.Net.Core)
 
-
-## For Java
+## Java
 
 **Free**
 * [Apache POI](https://poi.apache.org/)
@@ -55,3 +54,21 @@ List of spreadsheet readers.
 * [Calligra Sheets](https://calligra.org/), write and read
 * [Gnumeric](http://www.gnumeric.org/), write and read
 * [Aspose Excel Viewer](https://products.aspose.app/cells/viewer), read only, online only
+
+# Validators
+
+List of spreadsheet validators.
+
+## Java
+
+**Free**
+* [KEEPS Validator ODF](https://github.com/keeps/keeps-validator-odf), validate OpenDocument
+* [ODF Validator](https://odftoolkit.org/conformance/ODFValidator.html), validate OpenDocument
+* [ODF Validator online](https://odfvalidator.org/), validate OpenDocument online
+
+## C#
+
+**Free**
+* [OOXML Validator CLI](https://github.com/mikeebowen/OOXML-Validator), validate Office Open XML
+* [OOXML Validator VS Code extension](https://marketplace.visualstudio.com/items?itemName=mikeebowen.ooxml-validator-vscode), validate Office Open XML
+* [Open XML SDK](https://github.com/OfficeDev/Open-XML-SDK), validate Office Open XML
