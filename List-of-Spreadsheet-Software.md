@@ -1,4 +1,4 @@
-# Conversion
+# Conversion & Manipulation
 
 List of libraries and packages that can be used to convert and manipulate spreadsheet files programmatically.
 
@@ -21,6 +21,7 @@ List of libraries and packages that can be used to convert and manipulate spread
 
 **Free**
 * [Apache POI](https://poi.apache.org/)
+* [docx4j](https://www.docx4java.org/trac/docx4j)
 
 **Paid**
 * [Aspose Cells](https://www.nuget.org/packages/Aspose.Cells)
