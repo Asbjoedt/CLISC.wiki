@@ -5,10 +5,10 @@ List of libraries and packages that can be used to convert and manipulate spread
 ## C#
 
 **Free**
-* [Closed XML](https://www.nuget.org/packages/ClosedXML), only OOXML
+* [Closed XML](https://www.nuget.org/packages/ClosedXML), only Office Open XML file formats
 * [Excel Interop](https://www.nuget.org/packages/Microsoft.Office.Interop.Excel)
-* [NPOI](https://www.nuget.org/packages/NPOI), only OOXML
-* [Open XML SDK](https://www.nuget.org/packages/DocumentFormat.OpenXml), only OOXML
+* [NPOI](https://www.nuget.org/packages/NPOI), only Office Open XML file formats
+* [Open XML SDK](https://www.nuget.org/packages/DocumentFormat.OpenXml), only Office Open XML file formats
 
 **Paid**
 * [Aspose Cells](https://www.nuget.org/packages/Aspose.Cells)
@@ -19,13 +19,13 @@ List of libraries and packages that can be used to convert and manipulate spread
 
 ## Go
 **Free**
-* [Excelize](https://github.com/qax-os/excelize), only OOXML
+* [Excelize](https://github.com/qax-os/excelize), only Office Open XML file formats
 
 ## Java
 
 **Free**
-* [Apache POI](https://poi.apache.org/), only OOXML
-* [docx4j](https://www.docx4java.org/trac/docx4j)
+* [Apache POI](https://poi.apache.org/), only Office Open XML file formats
+* [docx4j](https://www.docx4java.org/trac/docx4j), only Office Open XML file formats
 
 **Paid**
 * [Aspose Cells](https://www.nuget.org/packages/Aspose.Cells)
@@ -72,13 +72,13 @@ List of spreadsheet validators.
 ## Java
 
 **Free**
-* [KEEPS Validator ODF](https://github.com/keeps/keeps-validator-odf), validate OpenDocument
-* [ODF Validator](https://odftoolkit.org/conformance/ODFValidator.html), validate OpenDocument
-* [ODF Validator online](https://odfvalidator.org/), validate OpenDocument online
+* [KEEPS Validator ODF](https://github.com/keeps/keeps-validator-odf), validate OpenDocument file formats
+* [ODF Validator](https://odftoolkit.org/conformance/ODFValidator.html), validate OpenDocument file formats
+* [ODF Validator online](https://odfvalidator.org/), validate OpenDocument file formats online
 
 ## C#
 
 **Free**
-* [OOXML Validator CLI](https://github.com/mikeebowen/OOXML-Validator), validate Office Open XML
-* [OOXML Validator VS Code extension](https://marketplace.visualstudio.com/items?itemName=mikeebowen.ooxml-validator-vscode), validate Office Open XML
-* [Open XML SDK](https://github.com/OfficeDev/Open-XML-SDK), validate Office Open XML
+* [OOXML Validator CLI](https://github.com/mikeebowen/OOXML-Validator), validate Office Open XML file formats
+* [OOXML Validator VS Code extension](https://marketplace.visualstudio.com/items?itemName=mikeebowen.ooxml-validator-vscode), validate Office Open XML file formats
+* [Open XML SDK](https://github.com/OfficeDev/Open-XML-SDK), validate Office Open XML file formats
