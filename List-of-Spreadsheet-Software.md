@@ -5,10 +5,10 @@ List of libraries and packages that can be used to convert and manipulate spread
 ## C#
 
 **Free**
-* [Closed XML](https://www.nuget.org/packages/ClosedXML)
+* [Closed XML](https://www.nuget.org/packages/ClosedXML), only OOXML
 * [Excel Interop](https://www.nuget.org/packages/Microsoft.Office.Interop.Excel)
-* [NPOI](https://www.nuget.org/packages/NPOI)
-* [Open XML SDK](https://www.nuget.org/packages/DocumentFormat.OpenXml)
+* [NPOI](https://www.nuget.org/packages/NPOI), only OOXML
+* [Open XML SDK](https://www.nuget.org/packages/DocumentFormat.OpenXml), only OOXML
 
 **Paid**
 * [Aspose Cells](https://www.nuget.org/packages/Aspose.Cells)
@@ -19,12 +19,12 @@ List of libraries and packages that can be used to convert and manipulate spread
 
 ## Go
 **Free**
-* [Excelize](https://github.com/qax-os/excelize)
+* [Excelize](https://github.com/qax-os/excelize), only OOXML
 
 ## Java
 
 **Free**
-* [Apache POI](https://poi.apache.org/)
+* [Apache POI](https://poi.apache.org/), only OOXML
 * [docx4j](https://www.docx4java.org/trac/docx4j)
 
 **Paid**
