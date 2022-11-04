@@ -17,6 +17,10 @@ List of libraries and packages that can be used to convert and manipulate spread
 * [Spire.XLS](https://www.nuget.org/packages/Spire.XLS)
 * [Syncfusion](https://www.nuget.org/packages/Syncfusion.XlsIO.Net.Core)
 
+## Go
+**Free**
+* [Excelize](https://github.com/qax-os/excelize)
+
 ## Java
 
 **Free**
@@ -25,6 +29,11 @@ List of libraries and packages that can be used to convert and manipulate spread
 
 **Paid**
 * [Aspose Cells](https://www.nuget.org/packages/Aspose.Cells)
+
+## PHP
+
+**Free**
+* [PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet)
 
 # Comparison
 
