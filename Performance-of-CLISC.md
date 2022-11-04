@@ -21,6 +21,7 @@ The following performance bottlenecks are observed.
 * Using ODF Validator takes A LONG TIME to validate large .ods spreadsheets
 * Using Beyond Compare 4 takes A LONG TIME to compare VERY large spreadsheets
 * Using Excel Interop increases workload times significantly if you process 1000s of spreadsheets, because Excel is opened and closed for each spreadsheet. The performance drain accumulates.
+* Using LibreOffice to create a copy of each spreadsheet increases workload times significantly if you process 1000s of spreadsheets, because LibreOffice is opened and closed for each spreadsheet. The performance drain accumulates.
 
 In general, it is observed that using Open XML SDK for OOXML spreadsheet manipulation and validation is VERY fast.
 
