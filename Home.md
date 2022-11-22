@@ -9,6 +9,7 @@ Welcome to the CLISC wiki!
 * [Significant properties of spreadsheets](https://github.com/Asbjoedt/CLISC/wiki/Significant-Properties-of-Spreadsheets)
 * [What is archival data quality for spreadsheets](https://github.com/Asbjoedt/CLISC/wiki/Archival-Data-Quality)
 * [Compare spreadsheets](https://github.com/Asbjoedt/CLISC/wiki/Compare-Spreadsheets)
+* [Structure of an OpenDocument spreadsheet](https://github.com/Asbjoedt/CLISC/wiki/OpenDocument:-Structure)
 * [Structure of an OOXML spreadsheet](https://github.com/Asbjoedt/CLISC/wiki/OOXML:-Structure)
 * [Transform .xlsx Transitional to .xlsx Strict conformance](https://github.com/Asbjoedt/CLISC/wiki/OOXML:-Transitional-to-Strict)
 * [Transform .xlsx Strict to .xlsx Transitional conformance](https://github.com/Asbjoedt/CLISC/wiki/OOXML:-Strict-to-Transitional)
