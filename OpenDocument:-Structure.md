@@ -1,11 +1,20 @@
 # Structure of an OpenDocument spreadsheet
 
 ## Data types
-* String
-* Numeric
+* Blank
 * Boolean
 * Formula
-* Blank
+* Numeric
+* String
+
+### Cell types
+* Boolean
+* Currency
+* Date
+* Float
+* Percentage
+* String
+* Time
 
 ## Standards
 * [ISO/IEC 26300-1:2015 - Part 1: OpenDocument Schema](https://www.iso.org/standard/66363.html)
