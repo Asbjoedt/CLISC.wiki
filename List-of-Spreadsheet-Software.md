@@ -47,6 +47,12 @@ List of software, that can be used to compare the contents of two different spre
 **Free**
 * [XL Comparator](https://www.xlcomparator.net/), online only
 
+# Inspection & Editing
+
+List of software, that can inspect and edit the code structure (XML) of individual spreadsheets.
+* [OOXML Tools](https://chrome.google.com/webstore/detail/ooxml-tools/bjmmjfdegplhkefakjkccocjanekbapn), Chrome extension
+* [OOXML Viewer](https://marketplace.visualstudio.com/items?itemName=yuenm18.ooxml-viewer), VS Code extension
+
 # Readers
 
 List of spreadsheet readers.
