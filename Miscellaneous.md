@@ -3,6 +3,10 @@ What Guido van Rossum (inventor of Python) thinks of Excel:
 
 **Jokes**
 
-I was trying to calculate the sum of all fears, but **Open** XML SDK told me this information was classified.
+I was trying to calculate the sum of all fears, but **Open XML** told me this information was classified.
 
-I tried to calculate 2+2, but I did not Excel.
+I tried to calculate 2+2, but I did not Excel. 
+
+(a joke with a Radiohead reference wow!)
+
+I set out to get all information, and even though I try, I cannot catch them all. Do I see sharp?
