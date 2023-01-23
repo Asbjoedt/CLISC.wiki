@@ -17,6 +17,7 @@ Welcome to the CLISC wiki!
 * [List of spreadsheet software](https://github.com/Asbjoedt/CLISC/wiki/List-of-Spreadsheet-Software)
 * [Open XML SDK code examples](https://github.com/Asbjoedt/CLISC/wiki/Open-XML-SDK-Code-Examples)
 * [Excel Interop code examples](https://github.com/Asbjoedt/CLISC/wiki/Excel-Interop-Code-Examples)
+* [Miscellaneous](https://github.com/Asbjoedt/CLISC/wiki/Miscellaneous)
 
 **Download**
 
