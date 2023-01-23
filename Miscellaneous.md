@@ -4,3 +4,5 @@ What Guido van Rossum (inventor of Python) thinks of Excel:
 **Jokes**
 
 I was trying to calculate the sum of all fears, but **Open** XML SDK told me this information was classified.
+
+I tried to calculate 2+2, but I did not Excel.
