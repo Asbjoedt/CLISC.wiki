@@ -10,3 +10,5 @@ I tried to calculate 2+2, but I did not Excel.
 (a joke with a Radiohead reference wow!)
 
 I set out to get all information, and even though I try, I cannot catch them all. Do I see sharp?
+
+The specs are written in hex.
