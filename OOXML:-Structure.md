@@ -60,6 +60,15 @@ All parts in a spreadsheet must be referenced in XML by ```.rels``` files. In th
 * **String**, serialized in XML as "str"
   - Type used when cell contains formula
 
+# Embeddings
+An OOXML compliant spreadsheet may contain embedded objects/files such as images, 3D objects, another OOXML package or any random binary file using OLE. The embedded object may be rendered visually displaying the actual data or as an clickable icon opening the file in its preferred application.
+
+An OOXML compliant spreadsheet cannot reference an embedded object in another OOXML file.
+
+An object may be referenced without embedding it. The reference may be rendered visually displaying the actual data or as an clickable icon opening the file in its preferred application.
+
+Charts and shapes complying to DrawingML specification are not embedded objects.
+
 # Encoding
 Conformant OOXML spreadsheets must be encoded in UTF-8 or UTF-16.
 
