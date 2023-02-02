@@ -8,9 +8,3 @@ I was trying to calculate the sum of all fears, but **Open XML** told me this in
 I tried to calculate 2+2, but I did not Excel. 
 
 (a joke with a Radiohead reference wow!)
-
-I set out to get all information, and even though I try, I cannot catch them all. Do I see sharp?
-
-The specs are written in hex.
-
-So I was walking down the street and I saw this man... _[joke to be continued]_
