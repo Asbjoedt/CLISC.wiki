@@ -4,8 +4,11 @@ What Guido van Rossum (inventor of Python) thinks of Excel:
 Video about the first spreadsheet application:
 * [The Story of VisiCalc](https://youtu.be/nDPD7U_M8yw), 20th of July 2021
 
-Link to international spreadsheets interest group
+Link to international spreadsheets risk interest group:
 * [European Spreadsheet Risks Interest Group](https://eusprig.org/)
+
+Article by Dr. Victoria Lemieux:
+* [Archiving: The Overlooked Spreadsheet Risk](https://arxiv.org/ftp/arxiv/papers/0803/0803.3231.pdf)
 
 **Jokes**
 
