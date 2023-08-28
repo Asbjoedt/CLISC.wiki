@@ -70,16 +70,24 @@ Lemieux uses an example of improper spreadsheet archiving in the article, that w
 
 ```Generally speaking the creation and management of spreadsheets, that fall in the first category falls to the end user.```
 
-````...an organisation should establish some controls over how end users create and store spreadsheets```
+```...an organisation should establish some controls over how end users create and store spreadsheets.```
 
-* ```Low criticality/small scale operations - designate folder ons erver as archival folder and place all spreadsheets in folder in P1317 or PDFIA format to lock down content.```
+* ```Low criticality/small scale operations - designate folder on server as archival folder and place all spreadsheets in folder in P1317 or PDFIA format to lock down content.```
 * ```High criticality/large scale operations. Introduce an electronic management system with WORM storage. Institute Life Cycle Management processes.```
 
 ```Paying attention to data archiving requirements at the time which a spreadsheet is created can make the process of archiving much easier and more effective in the long run.```
 
 **p. 12**
 
-``````
+```It is now generally agreed that reliance on backup processes is no longer a suitable data archiving strategy.```
+
+```When archiving spreadsheets to off-line and less expensive storage, the spreadsheet can be retained in its production format (e.g., an MS Excel file) or it can be converted to and retained in an open standard format such as PDF/A or WL to protect against technological change. The decision about the best format in which to retain the file should be in proportion to the expected length of time for which the spreadsheet must be retained, that i, the longer the retention, the better it will be to retain in an open format.```
+
+```It should be noted that the migrationof data into archival systems needs to be tightly controlled in order to ensure that data is not lost and that data authenticity and integrity is maintained.```
+
+**p. 13**
+
+```Most discussions of spreadsheet risk focus on the factors contributing to accuracy and reliability of spreadsheet data content. Archiving, however, is often overlooked. But, as argued in this paper, it is critical for full SOX compliance.```
 
 # Jokes
 
