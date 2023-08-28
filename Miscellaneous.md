@@ -1,3 +1,4 @@
+# Interesting references
 What Guido van Rossum (inventor of Python) thinks of Excel:
 * [Guido van Rossum: Python and the Future of Programming | Lex Fridman Podcast #341](https://www.youtube.com/watch?v=hnEVAdzfrc8&t=250s), 26th of Nov. 2022
 
@@ -10,7 +11,9 @@ Link to international spreadsheets risk interest group:
 Article by Dr. Victoria Lemieux:
 * [Archiving: The Overlooked Spreadsheet Risk](https://arxiv.org/ftp/arxiv/papers/0803/0803.3231.pdf)
 
-**Notable excerpts from Lemieux's article:**
+## Notable excerpts from Lemieux's article
+
+_Archiving: The Overlooked Spreadsheet Risk_ (2005) by Dr. Victoria Lemieux.
 
 p. 1
 
@@ -37,7 +40,15 @@ p. 4
 
 ```Many still rely on back up processes better suited to disaster recovery than to the preservation of evidence to meet legal and regulatory requirements.```
 
-**Jokes**
+p. 5
+
+```It is best to address spreadsheet archiving as part of setting up (if there is no programme in place), maintaining and ensuring compliance with an organisation-wide records management programme.```
+
+```Good records management practice calls for the establishment of Records Retention Schedules. These are documents that identify the records that must be created by law or regulation, and the period of time for which those records must be retained.```
+
+```...the U.S. courts have shown a distinct favouritism for the submission of evidence in its "native" form (i.e. electronic) rather than receiving a paper "copy".```
+
+# Jokes
 
 I was trying to calculate the sum of all fears, but **Open XML** told me this information was classified.
 
