@@ -10,6 +10,33 @@ Link to international spreadsheets risk interest group:
 Article by Dr. Victoria Lemieux:
 * [Archiving: The Overlooked Spreadsheet Risk](https://arxiv.org/ftp/arxiv/papers/0803/0803.3231.pdf)
 
+**Notable excerpts from Lemieux's article:**
+
+p. 1
+
+```...spreadsheets may be used to perform reconciliations by downloading information from two systems into separate MS Excel spreadsheets. MS Excel functions and pivot tables are then used to create summary data for each source.```
+
+p. 2
+
+```...discussion of SOX archiving requirements and how to mitigate archiving risks and introduce into an organisation best spreadsheet archiving practices for SOX compliance.```
+
+```Equally important, however, are the risks associated with failing to properly archive spreadsheets.```
+
+```Why should spreadsheet archiving be considered a critical risk area? Simple: there are risks to the business when critical information is not properly retained and accessible, especially in the post-SOX world.```
+
+p.3
+
+Lemieux uses an example of improper spreadsheet archiving in the article, that was characterized by:
+* Individualistic naming of files
+* Ad hoc assignment of storage location
+* Absence of any objective criteria governing deletion of spreadsheets from storage; no understanding of spreadsheets as "records" that needed to be kept as evidence
+* Failure to preserve a link to the business context in which spreadsheets were created
+* Inability to guarantee the authenticity and reliability of spreadsheets; no effort was made to "lock" down their content as part of a formal archiving process; after a period of time the integrity was seriously questionable
+
+p. 4
+
+```Many still rely on back up processes better suited to disaster recovery than to the preservation of evidence to meet legal and regulatory requirements.```
+
 **Jokes**
 
 I was trying to calculate the sum of all fears, but **Open XML** told me this information was classified.
