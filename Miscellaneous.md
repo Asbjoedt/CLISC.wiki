@@ -66,6 +66,21 @@ Lemieux uses an example of improper spreadsheet archiving in the article, that w
 
 ```Although, spreadsheets that fall into the first category do not perform complex functions, they still do form an important part of the trail of evidence that SOX requires. For this reason, it is risky simply to rely on archiving the source data and recreating the spreadsheet in the event of a request for documentation, as investigators will be looking for evidence with integrity and authenticity... As such, it is much less risky strategy to preserve, and be in a position to present, the entire evidentiary trail - source data and spreadsheet.```
 
+**p. 11**
+
+```Generally speaking the creation and management of spreadsheets, that fall in the first category falls to the end user.```
+
+````...an organisation should establish some controls over how end users create and store spreadsheets```
+
+* ```Low criticality/small scale operations - designate folder ons erver as archival folder and place all spreadsheets in folder in P1317 or PDFIA format to lock down content.```
+* ```High criticality/large scale operations. Introduce an electronic management system with WORM storage. Institute Life Cycle Management processes.```
+
+```Paying attention to data archiving requirements at the time which a spreadsheet is created can make the process of archiving much easier and more effective in the long run.```
+
+**p. 12**
+
+``````
+
 # Jokes
 
 I was trying to calculate the sum of all fears, but **Open XML** told me this information was classified.
