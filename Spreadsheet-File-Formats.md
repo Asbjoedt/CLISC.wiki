@@ -1,20 +1,3 @@
-# CLISC accepted file formats
-| Method  | Input file formats | Output file formats |
-| ------------- | ------------- | ------------- |
-| Count  | .gsheet, .fods, .numbers, .ods, .ots, .xla, .xlam, .xls, .xlsb, .xlsm, .xlsx (Transitional and Strict), .xlt, .xltm, .xltx  | |
-| Convert| .fods, .numbers, .ods, .ots, .xls, .xlsb, .xlsm, .xlsx (Transitional and Strict), .xlt, .xltm, .xltx   | .xlsx (Transitional) |
-| Compare | .xls, .xlsm, .xlsx (Transitional and Strict), .xlt, .xltm, .xltx |  |
-| Archive  | .xlsx (Transitional)  | .xlsx (Strict), .ods |
-
-# CLISC unaccepted file formats
-## Conversion
-* .xla and .xlam are Microsoft Excel Add-in files that only contains VBA code and cannot contain worksheet cell information. The add-in files can be used in conjunction with other spreadsheets to manipualte their contents. In CLISC, they are excluded from conversion but will be copied to the new archive directory, if archiving is selected.
-* .gsheet is only a hyperlink to the file in cloud Google Sheets and cannot be processed. Instead, you receive an alert to manually handle the identified spreadsheet. They will not be copied to the archive directory, if archiving is selected.
-* .csv, .tsv and .xml may be used to store data originated from or being used in a spreadsheet app, but they may also be used as datasets or tables used in other contexts. Therefore, it is impractical to assume they are spreadsheets. They will not be copied, if archiving is selected.
-* .123, .wks, .wk1, .wk2, .wk3, .wk4, .dif and .sxc were used by deprecated spreadsheet apps. These apps have been deprecated for over a decade and in most cases for much longer. They are not even included in the counting and they will not be copied, if archiving is selected.
-
-If you don't agree with the above assessments, [create an issue](https://github.com/Asbjoedt/CLISC/issues).
-
 # List of spreadsheet file formats
 
 * **Office Open XML (Excel) file formats:** .xlam, .xlsb, .xlsm, .xlsx, .xltm, .xltx
@@ -50,3 +33,20 @@ If you don't agree with the above assessments, [create an issue](https://github.
 
 ## Microsoft VBA Office spreadsheet file formats
 [Another list](https://docs.microsoft.com/en-us/office/vba/api/excel.xlfileformat) by Microsoft, which describes the file formats they accept in VBA programming language when using Excel to transform spreadsheets to another file format.
+
+# CLISC accepted file formats
+| Method  | Input file formats | Output file formats |
+| ------------- | ------------- | ------------- |
+| Count  | .gsheet, .fods, .numbers, .ods, .ots, .xla, .xlam, .xls, .xlsb, .xlsm, .xlsx (Transitional and Strict), .xlt, .xltm, .xltx  | |
+| Convert| .fods, .numbers, .ods, .ots, .xls, .xlsb, .xlsm, .xlsx (Transitional and Strict), .xlt, .xltm, .xltx   | .xlsx (Transitional) |
+| Compare | .xls, .xlsm, .xlsx (Transitional and Strict), .xlt, .xltm, .xltx |  |
+| Archive  | .xlsx (Transitional)  | .xlsx (Strict), .ods |
+
+# CLISC unaccepted file formats
+## Conversion
+* .xla and .xlam are Microsoft Excel Add-in files that only contains VBA code and cannot contain worksheet cell information. The add-in files can be used in conjunction with other spreadsheets to manipualte their contents. In CLISC, they are excluded from conversion but will be copied to the new archive directory, if archiving is selected.
+* .gsheet is only a hyperlink to the file in cloud Google Sheets and cannot be processed. Instead, you receive an alert to manually handle the identified spreadsheet. They will not be copied to the archive directory, if archiving is selected.
+* .csv, .tsv and .xml may be used to store data originated from or being used in a spreadsheet app, but they may also be used as datasets or tables used in other contexts. Therefore, it is impractical to assume they are spreadsheets. They will not be copied, if archiving is selected.
+* .123, .wks, .wk1, .wk2, .wk3, .wk4, .dif and .sxc were used by deprecated spreadsheet apps. These apps have been deprecated for over a decade and in most cases for much longer. They are not even included in the counting and they will not be copied, if archiving is selected.
+
+If you don't agree with the above assessments, [create an issue](https://github.com/Asbjoedt/CLISC/issues).
